@@ -1,0 +1,134 @@
+api/API.php
+
+  warn  php.lang.security.injection.tainted-callable.tainted-callable
+  Callable based on user input risks remote code execution.
+
+    23: $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.$_GET['search'].'%" or
+        code like "%'.$_GET['search'].'%"');
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli->prepare("INSERT INTO test(id,
+  label) VALUES (?, ?)");`) or a safe library.
+
+    23: $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.$_GET['search'].'%" or
+        code like "%'.$_GET['search'].'%"');
+
+  warn  php.lang.security.injection.tainted-callable.tainted-callable
+  Callable based on user input risks remote code execution.
+
+    38: $records = $conn->prepare('SELECT * FROM flights WHERE
+        substring(date_time_depart,1,10)="'.$_GET['date'].'" or
+        substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and
+        airport_to='.$_GET['to']);
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli->prepare("INSERT INTO test(id,
+  label) VALUES (?, ?)");`) or a safe library.
+
+    38: $records = $conn->prepare('SELECT * FROM flights WHERE
+        substring(date_time_depart,1,10)="'.$_GET['date'].'" or
+        substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and
+        airport_to='.$_GET['to']);
+
+  warn  php.lang.security.injection.tainted-callable.tainted-callable
+  Callable based on user input risks remote code execution.
+
+    57: $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.$_GET['email'].'" and
+        password= "'.md5($_GET['pass']).'"');
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli->prepare("INSERT INTO test(id,
+  label) VALUES (?, ?)");`) or a safe library.
+
+    57: $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.$_GET['email'].'" and
+        password= "'.md5($_GET['pass']).'"');
+
+    63: $sql = "UPDATE passengers SET token='".$token."' where email='".$_GET['email']."'";
+
+  warn  php.lang.security.injection.tainted-callable.tainted-callable
+  Callable based on user input risks remote code execution.
+
+    64: $stmt = $conn->prepare($sql);
+
+    83: $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.($_GET['passenger']).'" and
+        token="'.($_GET['token']).'"');
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli->prepare("INSERT INTO test(id,
+  label) VALUES (?, ?)");`) or a safe library.
+
+    83: $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.($_GET['passenger']).'" and
+        token="'.($_GET['token']).'"');
+
+    88: $sql = "INSERT INTO bookings (passenger, flight,status) VALUES ('" . $_GET['passenger'] . "','" .
+        $_GET['flight'] . "', 'OK')";
+
+  warn  php.lang.security.injection.tainted-callable.tainted-callable
+  Callable based on user input risks remote code execution.
+
+    89: $stmt = $conn->prepare($sql);
+
+docker-compose.yml
+
+  warn  yaml.docker-compose.security.no-new-privileges.no-new-privileges
+  Service 'db' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-
+  privileges:true' in 'security_opt' to prevent this.
+
+     5: db:
+
+  warn  yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service
+  Service 'db' is running with a writable root filesystem. This may allow malicious applications to
+  download and run additional payloads, or modify container files. If an application inside a container
+  has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service to
+  prevent this.
+
+     5: db:
+
+web-app/book.html
+
+  warn  html.security.audit.missing-integrity.missing-integrity
+  This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows
+  for the browser to verify that externally hosted files (for example from a CDN) are delivered without
+  unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted
+  resource, this could lead to XSS and other types of attacks. To prevent this, include the
+  base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the
+  'integrity' attribute for all externally hosted files.
+
+   153: <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+web-app/index.html
+
+  warn  html.security.audit.missing-integrity.missing-integrity
+  This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows
+  for the browser to verify that externally hosted files (for example from a CDN) are delivered without
+  unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted
+  resource, this could lead to XSS and other types of attacks. To prevent this, include the
+  base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the
+  'integrity' attribute for all externally hosted files.
+
+    32: <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+web-app/service.html
+
+  warn  html.security.audit.missing-integrity.missing-integrity
+  This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows
+  for the browser to verify that externally hosted files (for example from a CDN) are delivered without
+  unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted
+  resource, this could lead to XSS and other types of attacks. To prevent this, include the
+  base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the
+  'integrity' attribute for all externally hosted files.
+
+    59: <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+

@@ -1,0 +1,28 @@
+Entries in perl database: 33
+Entries in ruby database: 46
+Entries in python database: 62
+Entries in c database: 334
+Entries in php database: 55
+Analyzing api/API.php
+Analyzing api/database.php
+Analyzing cgi-bin/status_check.cpp
+cgi-bin/status_check.cpp:9: High: fixed size local buffer
+Extra care should be taken to ensure that character arrays that are allocated
+on the stack are used safely.  They are prime targets for buffer overflow
+attacks.
+
+cgi-bin/status_check.cpp:11: High: getenv
+Environment variables are highly untrustable input. They may be of any length, and contain any data. Do not make any assumptions regarding content or length. If at all possible avoid using them, and if it is necessary, sanitize them and truncate them to a reasonable length.
+
+cgi-bin/status_check.cpp:12: High: strcat
+Check to be sure that argument 2 passed to this function call will not copy
+more data than can be handled, resulting in a buffer overflow.
+
+cgi-bin/status_check.cpp:13: High: system
+Argument 1 to this function call should be checked to ensure that it does not
+come from an untrusted source without first verifying that it contains nothing
+dangerous.
+
+Total lines analyzed: 141
+Total time 0.000208 seconds
+677884 lines per second

@@ -1,0 +1,1567 @@
+----------------------------------------------------------------------------------------------------
+------------------------------------ MegaLinter, by OX Security ------------------------------------
+----------------------------------------------------------------------------------------------------
+ - Image Creation Date: 2026-10-31T20:01:22Z
+ - Image Revision: f2fe8c1cba37091848df3e524066c8c23ef353ed
+ - Image Version: v10.2.0
+----------------------------------------------------------------------------------------------------
+The MegaLinter documentation can be found at:
+ - https://megalinter.io/10.2.0
+----------------------------------------------------------------------------------------------------
+MegaLinter initialization
+MegaLinter will analyze workspace [/tmp/lint]
+
+[Activation] ACTION_ACTIONLINT has been set inactive, as subdirectory has not been found: .github/workflows (set value "any" to always activate)
+[Activation] ACTION_ZIZMOR has been set inactive, as subdirectory has not been found: .github/workflows (set value "any" to always activate)
+[Activation] ANSIBLE_ANSIBLE_LINT has been set inactive, as none of these files has been found: ['.ansible-lint', '.ansible-lint.yml', '.ansible-lint.yaml', '.config/ansible-lint.yml', '.config/ansible-lint.yaml']
+[Activation] CSS_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] EDITORCONFIG_EDITORCONFIG_CHECKER has been set inactive, as none of these files has been found: ['.editorconfig']
+[Activation] GRAPHQL_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] JAVASCRIPT_ES has been set inactive, as none of these files has been found: ['eslint.config.js', 'eslint.config.mjs', 'eslint.config.cjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts', '.eslintrc.json', '.eslintrc.yml', '.eslintrc.yaml', '.eslintrc.js', '.eslintrc.cjs', 'package.json:eslintConfig']
+[Activation] JAVASCRIPT_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] JSON_NPM_PACKAGE_JSON_LINT has been set inactive, as none of these files has been found: ['package.json']
+[Activation] JSON_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] JSX_ESLINT has been set inactive, as none of these files has been found: ['eslint.config.js', 'eslint.config.mjs', 'eslint.config.cjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts', '.eslintrc.json', '.eslintrc.yml', '.eslintrc.yaml', '.eslintrc.js', '.eslintrc.cjs', 'package.json:eslintConfig']
+[Activation] JSX_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] KUBERNETES_KUBECONFORM has been set inactive, as subdirectory has not been found: kubernetes (set value "any" to always activate)
+[Activation] KUBERNETES_HELM has been set inactive, as none of these files has been found: ['Chart.yml', 'Chart.yaml']
+[Activation] KUBERNETES_KUBESCAPE has been set inactive, as none of these files has been found: ['Chart.yml', 'Chart.yaml']
+[Activation] REPOSITORY_LS_LINT has been set inactive, as none of these files has been found: ['.ls-lint.yml']
+[SemgrepLinter] Deactivated because no ruleset has been defined
+[Activation] SALESFORCE_CODE_ANALYZER_APEX has been set inactive, as subdirectory has not been found: force-app (set value "any" to always activate)
+[Activation] SALESFORCE_CODE_ANALYZER_AURA has been set inactive, as subdirectory has not been found: force-app (set value "any" to always activate)
+[Activation] SALESFORCE_CODE_ANALYZER_LWC has been set inactive, as subdirectory has not been found: force-app (set value "any" to always activate)
+[Activation] SALESFORCE_CODE_ANALYZER_FLOW has been set inactive, as subdirectory has not been found: force-app (set value "any" to always activate)
+[Activation] SPELL_PROSELINT has been set inactive, as none of these files has been found: ['.proselintrc.json', 'proselint/config.json']
+[Activation] SPELL_VALE has been set inactive, as none of these files has been found: ['.vale.ini']
+[Activation] SPELL_CODESPELL has been set inactive, as none of these files has been found: ['.codespellrc']
+[Activation] SQL_SQLFLUFF has been set inactive, as none of these files has been found: ['.sqlfluff']
+[Activation] SWIFT_SWIFTLINT has been set inactive, as none of these files has been found: ['.swiftlint.yml']
+[Activation] TSX_ESLINT has been set inactive, as none of these files has been found: ['eslint.config.js', 'eslint.config.mjs', 'eslint.config.cjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts', '.eslintrc.json', '.eslintrc.yml', '.eslintrc.yaml', '.eslintrc.js', '.eslintrc.cjs', 'package.json:eslintConfig']
+[Activation] TSX_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+[Activation] TYPESCRIPT_ES has been set inactive, as none of these files has been found: ['eslint.config.js', 'eslint.config.mjs', 'eslint.config.cjs', 'eslint.config.ts', 'eslint.config.mts', 'eslint.config.cts', '.eslintrc.json', '.eslintrc.yml', '.eslintrc.yaml', '.eslintrc.js', '.eslintrc.cjs', 'package.json:eslintConfig']
+[Activation] TYPESCRIPT_BIOME has been set inactive, as none of these files has been found: ['biome.json', 'biome.jsonc']
+COFFEE_COFFEELINT has been disabled in MegaLinter for the following reason: CoffeeScript tooling is discontinued, and coffeelint can not honor EXCLUDED_DIRECTORIES (it has no exclusion option and only reads .coffeelintignore from its working directory). The linter will be removed in a future version
+GRAPHQL_GRAPHQL_SCHEMA_LINTER has been disabled in MegaLinter for the following reason: graphql-schema-linter is unmaintained (no release or commit since May 2022) and its peer dependency range pins graphql to ^15 or ^16, which blocks the whole GraphQL npm install from moving to graphql v17. Use GRAPHQL_BIOME to lint GraphQL files. The linter will be removed in a future version
+Skipped linters: ACTION_ACTIONLINT, ACTION_ZIZMOR, ANSIBLE_ANSIBLE_LINT, COFFEE_COFFEELINT, CSS_BIOME, EDITORCONFIG_EDITORCONFIG_CHECKER, GRAPHQL_BIOME, GRAPHQL_GRAPHQL_SCHEMA_LINTER, JAVASCRIPT_BIOME, JAVASCRIPT_ES, JAVASCRIPT_PRETTIER, JSON_BIOME, JSON_NPM_PACKAGE_JSON_LINT, JSX_BIOME, JSX_ESLINT, KUBERNETES_HELM, KUBERNETES_KUBECONFORM, KUBERNETES_KUBESCAPE, MARKDOWN_RUMDL, PYTHON_RUFF_FORMAT, REPOSITORY_LS_LINT, REPOSITORY_SEMGREP, SALESFORCE_CODE_ANALYZER_APEX, SALESFORCE_CODE_ANALYZER_APEXGURU, SALESFORCE_CODE_ANALYZER_AURA, SALESFORCE_CODE_ANALYZER_FLOW, SALESFORCE_CODE_ANALYZER_LWC, SPELL_CODESPELL, SPELL_PROSELINT, SPELL_VALE, SQL_SQLFLUFF, SWIFT_SWIFTLINT, TSX_BIOME, TSX_ESLINT, TYPESCRIPT_BIOME, TYPESCRIPT_ES, TYPESCRIPT_PRETTIER
+Some linters were skipped due to activation rules:
+- JAVASCRIPT_PRETTIER: JAVASCRIPT_DEFAULT_STYLE=standard (set JAVASCRIPT_DEFAULT_STYLE=prettier to activate)
+- MARKDOWN_RUMDL: MARKDOWN_DEFAULT_STYLE=markdownlint (set MARKDOWN_DEFAULT_STYLE=rumdl to activate)
+- PYTHON_RUFF_FORMAT: PYTHON_DEFAULT_STYLE=black (set PYTHON_DEFAULT_STYLE=ruff to activate)
+- SALESFORCE_CODE_ANALYZER_APEXGURU: SFDX_AUTH_URL is not set (define SFDX_AUTH_URL to activate)
+- TYPESCRIPT_PRETTIER: TYPESCRIPT_DEFAULT_STYLE=standard (set TYPESCRIPT_DEFAULT_STYLE=prettier to activate)
+[ApiReporter] Not enabled as API_REPORTER is not defined to true
+To receive reports as email, please set variable EMAIL_REPORTER_EMAIL
+
+MegaLinter now collects the files to analyse
+Listing all files in directory [/tmp/lint], then filter with:
+- File extensions: , .R, .RMD, .Rmd, .bash, .bicep, .c, .c++, .cc, .cdxml, .clj, .cljc, .cljs, .config, .cpp, .cs, .csproj, .css, .cu, .cuh, .cxx, .dart, .dash, .edn, .env, .feature, .go, .gradle, .groovy, .gvy, .h, .h++, .hcl, .hh, .hpp, .htm, .html, .hxx, .ipynb, .java, .js, .json, .json5, .jsonc, .ksh, .kt, .kts, .lua, .markdown, .md, .mdx, .nf, .p6, .php, .pl, .pl6, .pm, .pm6, .props, .proto, .ps1, .ps1xml, .psd1, .psm1, .psrc, .pssc, .pxd, .py, .pyi, .pyx, .r, .raku, .rakumod, .rakutest, .rb, .resource, .robot, .rs, .rst, .saas, .scala, .scss, .sh, .smk, .t, .targets, .tex, .tf, .tofu, .ts, .txt, .vb, .xml, .xsd, .yaml, .yml
+- File names (regex): (.*\.)?Dockerfile, Containerfile, Jenkinsfile, Snakefile
+- Excluding .gitignored files [0]: 
+Kept [16] files on [21] found files
+
++----MATCHING LINTERS-------------------+------------------------------------------------------------------------+----------------+------------+
+| Descriptor | Linter                   | Criteria                                                               | Matching files | Format/Fix |
++------------+--------------------------+------------------------------------------------------------------------+----------------+------------+
+| COPYPASTE  | jscpd                    |                                                                        | project        | no         |
+| CPP        | cppcheck                 | .cpp|.h|.cc|.hpp|.cxx|.cu|.hxx|.c++|.hh|.h++|.cuh                      | 1              | no         |
+| CPP        | cpplint                  | .cpp|.h|.cc|.hpp|.cxx|.cu|.hxx|.c++|.hh|.h++|.cuh                      | 1              | no         |
+| CPP        | clang-format             | .cpp|.h|.cc|.hpp|.cxx|.cu|.hxx|.c++|.hh|.h++|.cuh                      | 1              | no         |
+| CSS        | stylelint                | .css|.scss|.saas                                                       | 2              | no         |
+| DOCKERFILE | hadolint                 | Containerfile|(.*\.)?Dockerfile                                        | 1              | no         |
+| HTML       | djlint                   | .html|.htm                                                             | 3              | no         |
+| HTML       | htmlhint                 | .html|.htm                                                             | 3              | no         |
+| JAVASCRIPT | standard                 | .js                                                                    | 3              | no         |
+| MARKDOWN   | markdownlint             | .md                                                                    | 1              | no         |
+| MARKDOWN   | markdown-table-formatter | .md                                                                    | 1              | no         |
+| PHP        | phpcs                    | .php                                                                   | 2              | no         |
+| PHP        | phpstan                  | .php                                                                   | 2              | no         |
+| PHP        | psalm                    | .php                                                                   | 2              | no         |
+| PHP        | phplint                  | .php                                                                   | 2              | no         |
+| PHP        | php-cs-fixer             | .php                                                                   | project        | no         |
+| REPOSITORY | checkov                  |                                                                        | project        | no         |
+| REPOSITORY | devskim                  |                                                                        | project        | no         |
+| REPOSITORY | dustilock                |                                                                        | project        | no         |
+| REPOSITORY | git_diff                 |                                                                        | project        | no         |
+| REPOSITORY | betterleaks              |                                                                        | project        | no         |
+| REPOSITORY | grype                    |                                                                        | project        | no         |
+| REPOSITORY | osv-scanner              |                                                                        | project        | no         |
+| REPOSITORY | secretlint               |                                                                        | project        | no         |
+| REPOSITORY | syft                     |                                                                        | project        | no         |
+| REPOSITORY | trivy                    |                                                                        | project        | no         |
+| REPOSITORY | trivy-sbom               |                                                                        | project        | no         |
+| REPOSITORY | trufflehog               |                                                                        | project        | no         |
+| REPOSITORY | kingfisher               |                                                                        | project        | no         |
+| SPELL      | cspell                   |                                                                        | 16             | no         |
+| SPELL      | lychee                   | .md|.mdx|.markdown|.html|.htm|.rst|.txt|.json|.jsonc|.json5|.yaml|.yml | 6              | no         |
+| YAML       | prettier                 | .yml|.yaml                                                             | 1              | no         |
+| YAML       | yamllint                 | .yml|.yaml                                                             | 1              | no         |
+| YAML       | v8r                      | .yml|.yaml                                                             | 1              | no         |
++------------+--------------------------+------------------------------------------------------------------------+----------------+------------+
+
+Processing linters on [15] parallel cores of [16], one core is kept free outside CI… (can be changed with variable PARALLEL_PROCESS_NUMBER)
+[Checkov] Adding '--skip-framework secrets' to the checkov command, as secrets scanning is delegated to REPOSITORY_BETTERLEAKS, REPOSITORY_SECRETLINT, REPOSITORY_TRUFFLEHOG, REPOSITORY_KINGFISHER. Define --framework or --skip-framework in REPOSITORY_CHECKOV_ARGUMENTS to override this behavior.
+[osv-scanner] [REPOSITORY_OSV_SCANNER_ERROR_NO_PACKAGE_SOURCES] osv-scanner found no lockfiles, manifests, or SBOMs to scan in the repository.
+This is a configuration/scope issue, not a vulnerability finding.
+Resolutions:
+  - Verify the repository actually contains a supported lockfile (package-lock.json, go.sum, Gemfile.lock, Pipfile.lock, etc.) at the scanned path.
+  - If this is expected for some sub-projects, disable osv-scanner for the affected paths or mark it non-blocking via `DISABLE_ERRORS_LINTERS`.
+[osv-scanner] No package sources found (exit 128) — treating as success (nothing to scan)
+Unable to get number of errors with regex_count and \[error\]
+[31m❌ Linted [COPYPASTE] files with [jscpd]: Found 6 error(s) and 0 warning(s) - (1.56s)[0m
+- Using [jscpd v5.4.2] https://megalinter.io/10.2.0/descriptors/copypaste_jscpd
+- MegaLinter key: [COPYPASTE_JSCPD]
+- Rules config: [.jscpd.json]
+- CWD: [/tmp/lint]
+- Command: [jscpd --reporters console,html --output /tmp/lint/megalinter-reports/copy-paste/ -c /tmp/lint/megalinter-reports/jscpd-config.json]
+[Excluded directories] Generated /tmp/lint/megalinter-reports/jscpd-config.json merging EXCLUDED_DIRECTORIES into the jscpd ignore list (disable with COPYPASTE_JSCPD_FORWARD_EXCLUDED_DIRECTORIES: false)
+--Error detail:
+Using config from /tmp/lint/megalinter-reports/jscpd-config.json
+[1mClone found (php)[22m
+ - [1m[32mapi/API.php[39m[22m [23:143 - 32:33] (10 lines, 79 tokens)
+   api/API.php [38:239 - 47:33]
+[1mClone found (txt)[22m
+ - [1m[32mreports/opengrep.txt[39m[22m [7:42 - 14:47] (8 lines, 103 tokens)
+   reports/opengrep.txt [43:43 - 50:47]
+[1mClone found (txt)[22m
+ - [1m[32mreports/opengrep.txt[39m[22m [7:42 - 14:47] (8 lines, 103 tokens)
+   reports/opengrep.txt [63:37 - 70:47]
+[1mClone found (txt)[22m
+ - [1m[32mreports/opengrep.txt[39m[22m [9:3 - 14:47] (6 lines, 102 tokens)
+   reports/opengrep.txt [27:3 - 32:47]
+[1mClone found (txt)[22m
+ - [1m[32mreports/opengrep.txt[39m[22m [99:13 - 107:57] (9 lines, 112 tokens)
+   reports/opengrep.txt [111:14 - 119:57]
+[1mClone found (txt)[22m
+ - [1m[32mreports/opengrep.txt[39m[22m [99:13 - 107:57] (9 lines, 112 tokens)
+   reports/opengrep.txt [123:16 - 131:57]
+[90m┌────────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐[39m
+[90m│[39m[31m Format     [39m[90m│[39m[31m Files analyzed [39m[90m│[39m[31m Total lines [39m[90m│[39m[31m Total tokens [39m[90m│[39m[31m Clones found [39m[90m│[39m[31m Duplicated lines [39m[90m│[39m[31m Duplicated tokens [39m[90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m cpp        [90m│[39m 1              [90m│[39m 16          [90m│[39m 86           [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m css        [90m│[39m 2              [90m│[39m 124         [90m│[39m 830          [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m docker     [90m│[39m 1              [90m│[39m 17          [90m│[39m 103          [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m javascript [90m│[39m 2              [90m│[39m 104         [90m│[39m 16396        [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m php        [90m│[39m 2              [90m│[39m 120         [90m│[39m 881          [90m│[39m 1            [90m│[39m 10 (8.33%)       [90m│[39m 79 (8.97%)        [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m sql        [90m│[39m 1              [90m│[39m 4116        [90m│[39m 35439        [90m│[39m 0            [90m│[39m 0 (0.00%)        [90m│[39m 0 (0.00%)         [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m txt        [90m│[39m 1              [90m│[39m 133         [90m│[39m 1366         [90m│[39m 5            [90m│[39m 40 (30.08%)      [90m│[39m 532 (38.95%)      [90m│[39m
+[90m├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤[39m
+[90m│[39m [1mTotal:[22m     [90m│[39m 10             [90m│[39m 4630        [90m│[39m 55101        [90m│[39m 6            [90m│[39m 50 (1.08%)       [90m│[39m 611 (1.11%)       [90m│[39m
+[90m└────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘[39m
+[90mFound 6 clones.[39m
+[32mHTML report saved to /tmp/lint/megalinter-reports/copy-paste/jscpd-report.html[39m
+ERROR: jscpd found too many duplicates (1.1%) over threshold (0.0%)
+[90mtime: 120.822ms[39m
+
+
+[31m❌ Linted [CPP] files with [clang-format]: Found 16 error(s) and 0 warning(s) - (1.45s)[0m
+- Using [clang-format v22.1.3] https://megalinter.io/10.2.0/descriptors/cpp_clang_format
+- MegaLinter key: [CPP_CLANG_FORMAT]
+- Rules config: identified by [clang-format]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [clang-format --Werror --dry-run cgi-bin/status_check.cpp]
+--Error detail:
+cgi-bin/status_check.cpp:1:1: error: code should be clang-formatted [-Wclang-format-violations]
+#include <iostream>
+^
+cgi-bin/status_check.cpp:7:9: error: code should be clang-formatted [-Wclang-format-violations]
+int main () {
+        ^
+cgi-bin/status_check.cpp:7:14: error: code should be clang-formatted [-Wclang-format-violations]
+int main () {
+             ^
+cgi-bin/status_check.cpp:8:15: error: code should be clang-formatted [-Wclang-format-violations]
+   int status;
+              ^
+cgi-bin/status_check.cpp:9:16: error: code should be clang-formatted [-Wclang-format-violations]
+   char t[1024]="ps -eo lstart,cmd | grep ";
+               ^
+cgi-bin/status_check.cpp:9:17: error: code should be clang-formatted [-Wclang-format-violations]
+   char t[1024]="ps -eo lstart,cmd | grep ";
+                ^
+cgi-bin/status_check.cpp:9:45: error: code should be clang-formatted [-Wclang-format-violations]
+   char t[1024]="ps -eo lstart,cmd | grep ";
+                                            ^
+cgi-bin/status_check.cpp:10:44: error: code should be clang-formatted [-Wclang-format-violations]
+   cout << "Content-type:text/html\r\n\r\n"<<endl;
+                                           ^
+cgi-bin/status_check.cpp:10:46: error: code should be clang-formatted [-Wclang-format-violations]
+   cout << "Content-type:text/html\r\n\r\n"<<endl;
+                                             ^
+cgi-bin/status_check.cpp:10:51: error: code should be clang-formatted [-Wclang-format-violations]
+   cout << "Content-type:text/html\r\n\r\n"<<endl;
+                                                  ^
+cgi-bin/status_check.cpp:11:41: error: code should be clang-formatted [-Wclang-format-violations]
+   char *value = getenv("QUERY_STRING");
+                                        ^
+cgi-bin/status_check.cpp:12:13: error: code should be clang-formatted [-Wclang-format-violations]
+   strcat(t,value);
+            ^
+cgi-bin/status_check.cpp:12:20: error: code should be clang-formatted [-Wclang-format-violations]
+   strcat(t,value);
+                   ^
+cgi-bin/status_check.cpp:13:29: error: code should be clang-formatted [-Wclang-format-violations]
+   status = system(strcat(t," | grep -v grep | head -n 1 | awk '{ print $1\" \"$3\" \"$2\" \"$5\" \"$4}'"));
+                            ^
+cgi-bin/status_check.cpp:13:78: error: code should be clang-formatted [-Wclang-format-violations]
+   status = system(strcat(t," | grep -v grep | head -n 1 | awk '{ print $1\" \"$3\" \"$2\" \"$5\" \"$4}'"));
+                                                                             ^
+cgi-bin/status_check.cpp:13:109: error: code should be clang-formatted [-Wclang-format-violations]
+   status = system(strcat(t," | grep -v grep | head -n 1 | awk '{ print $1\" \"$3\" \"$2\" \"$5\" \"$4}'"));
+                                                                                                            ^
+
+
+[32m✅ Linted [CPP] files with [cppcheck] successfully - (0.65s)[0m
+- Using [cppcheck v2.21.0] https://megalinter.io/10.2.0/descriptors/cpp_cppcheck
+- MegaLinter key: [CPP_CPPCHECK]
+- Rules config: identified by [cppcheck]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [cppcheck --error-exitcode=1 cgi-bin/status_check.cpp]
+
+[31m❌ Linted [CPP] files with [cpplint]: Found 21 error(s) and 0 warning(s) - (1.16s)[0m
+- Using [cpplint v2.0.2] https://megalinter.io/10.2.0/descriptors/cpp_cpplint
+- MegaLinter key: [CPP_CPPLINT]
+- Rules config: identified by [cpplint]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [cpplint --extensions=cpp cgi-bin/status_check.cpp]
+--Error detail:
+cgi-bin/status_check.cpp:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
+cgi-bin/status_check.cpp:2:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:3:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:4:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:5:  Do not use namespace using-directives.  Use using-declarations instead.  [build/namespaces] [5]
+cgi-bin/status_check.cpp:7:  Extra space before ( in function call  [whitespace/parens] [4]
+cgi-bin/status_check.cpp:8:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:9:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:10:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:10:  Missing spaces around <<  [whitespace/operators] [3]
+cgi-bin/status_check.cpp:11:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:12:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:12:  Missing space after ,  [whitespace/comma] [3]
+cgi-bin/status_check.cpp:12:  Almost always, snprintf is better than strcat  [runtime/printf] [4]
+cgi-bin/status_check.cpp:13:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:13:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+cgi-bin/status_check.cpp:13:  Missing space after ,  [whitespace/comma] [3]
+cgi-bin/status_check.cpp:13:  Almost always, snprintf is better than strcat  [runtime/printf] [4]
+cgi-bin/status_check.cpp:14:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:14:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
+cgi-bin/status_check.cpp:15:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+Done processing cgi-bin/status_check.cpp
+Total errors found: 21
+
+
+[31m❌ Linted [CSS] files with [stylelint]: Found 38 error(s) and 0 warning(s) - (3.85s)[0m
+- Using [stylelint v17.16.0] https://megalinter.io/10.2.0/descriptors/css_stylelint
+- MegaLinter key: [CSS_STYLELINT]
+- Rules config: [.stylelintrc.json]
+- Number of files analyzed: [2]
+- CWD: [/tmp/lint]
+- Command: [stylelint --config /action/lib/.automation/.stylelintrc.json web-app/css/book.css web-app/css/signin.css --config-basedir /node-deps]
+--Error detail:
+
+web-app/css/book.css
+   [2m4:1[22m   [31m[31m✖[39m  Expected empty line before at-rule               [2mat-rule-empty-line-before[22m
+   [2m4:8[22m   [31m[31m✖[39m  Expected "context" media feature range notation  [2mmedia-feature-range-notation[22m
+  [2m25:43[22m  [31m[31m✖[39m  Expected "rgba" to be "rgb"                      [2mcolor-function-alias-notation[22m
+  [2m25:43[22m  [31m[31m✖[39m  Expected modern color-function notation          [2mcolor-function-notation[22m
+  [2m25:57[22m  [31m[31m✖[39m  Expected ".05" to be "5%"                        [2malpha-value-notation[22m
+  [2m28:3[22m   [31m[31m✖[39m  Expected whitespace after "/*"                   [2mcomment-whitespace-inside[22m
+  [2m28:31[22m  [31m[31m✖[39m  Expected whitespace before "*/"                  [2mcomment-whitespace-inside[22m
+  [2m31:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m32:16[22m  [31m[31m✖[39m  Missing generic font family                      [2mfont-family-no-missing-generic-family-keyword[22m
+  [2m36:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m37:7[22m   [31m[31m✖[39m  Expected whitespace after "/*"                   [2mcomment-whitespace-inside[22m
+  [2m37:48[22m  [31m[31m✖[39m  Expected whitespace before "*/"                  [2mcomment-whitespace-inside[22m
+  [2m41:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m47:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m47:12[22m  [31m[31m✖[39m  Expected quotes around "text"                    [2mselector-attribute-quotes[22m
+  [2m51:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m51:12[22m  [31m[31m✖[39m  Expected quotes around "submit"                  [2mselector-attribute-quotes[22m
+  [2m52:23[22m  [31m[31m✖[39m  Expected "DodgerBlue" to be "dodgerblue"         [2mvalue-keyword-case[22m
+  [2m55:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m61:5[22m   [31m[31m✖[39m  Expected empty line before comment               [2mcomment-empty-line-before[22m
+  [2m61:7[22m   [31m[31m✖[39m  Expected whitespace after "/*"                   [2mcomment-whitespace-inside[22m
+  [2m61:76[22m  [31m[31m✖[39m  Expected whitespace before "*/"                  [2mcomment-whitespace-inside[22m
+  [2m66:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m72:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m73:7[22m   [31m[31m✖[39m  Expected whitespace after "/*"                   [2mcomment-whitespace-inside[22m
+  [2m73:28[22m  [31m[31m✖[39m  Expected whitespace before "*/"                  [2mcomment-whitespace-inside[22m
+  [2m76:1[22m   [31m[31m✖[39m  Expected empty line before rule                  [2mrule-empty-line-before[22m
+  [2m77:7[22m   [31m[31m✖[39m  Expected whitespace after "/*"                   [2mcomment-whitespace-inside[22m
+  [2m77:61[22m  [31m[31m✖[39m  Expected whitespace before "*/"                  [2mcomment-whitespace-inside[22m
+  [2m78:23[22m  [31m[31m✖[39m  Expected "DodgerBlue" to be "dodgerblue"         [2mvalue-keyword-case[22m
+  [2m79:12[22m  [31m[31m✖[39m  Expected "#ffffff" to be "#fff"                  [2mcolor-hex-length[22m
+
+web-app/css/signin.css
+   [2m7:14[22m  [31m[31m✖[39m  Unknown value "-ms-flexbox" for property "display"  [2mdeclaration-property-value-no-unknown[22m
+   [2m7:14[22m  [31m[31m✖[39m  Vendor-prefixed value "-ms-flexbox"                 [2mvalue-no-vendor-prefix[22m
+  [2m22:1[22m   [31m[31m✖[39m  Expected empty line before rule                     [2mrule-empty-line-before[22m
+  [2m25:1[22m   [31m[31m✖[39m  Expected empty line before rule                     [2mrule-empty-line-before[22m
+  [2m32:1[22m   [31m[31m✖[39m  Expected empty line before rule                     [2mrule-empty-line-before[22m
+  [2m35:1[22m   [31m[31m✖[39m  Expected empty line before rule                     [2mrule-empty-line-before[22m
+  [2m40:1[22m   [31m[31m✖[39m  Expected empty line before rule                     [2mrule-empty-line-before[22m
+
+[31m✖[39m 38 problems ([31m38 errors[39m, [33m0 warnings[39m)
+  36 errors potentially fixable with the "--fix" option.
+
+
+
+[31m❌ Linted [DOCKERFILE] files with [hadolint]: Found 1 error(s) and 0 warning(s) - (0.46s)[0m
+- Using [hadolint v2.15.1] https://megalinter.io/10.2.0/descriptors/dockerfile_hadolint
+- MegaLinter key: [DOCKERFILE_HADOLINT]
+- Rules config: [.hadolint.yaml]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [hadolint --config /action/lib/.automation/.hadolint.yaml Dockerfile]
+--Error detail:
+Dockerfile:10 DL3059 [92minfo[0m: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:11 DL3059 [92minfo[0m: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:12 DL3059 [92minfo[0m: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:13 DL3001 [92minfo[0m: For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`
+Dockerfile:13 DL3059 [92minfo[0m: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:14 DL3059 [92minfo[0m: Multiple consecutive `RUN` instructions. Consider consolidation.
+
+
+[31m❌ Linted [HTML] files with [djlint]: Found 17 error(s) and 0 warning(s) - (3.45s)[0m
+- Using [djlint v1.47.0] https://megalinter.io/10.2.0/descriptors/html_djlint
+- MegaLinter key: [HTML_DJLINT]
+- Rules config: identified by [djlint]
+- Number of files analyzed: [3]
+- CWD: [/tmp/lint]
+- Command: [djlint web-app/book.html web-app/index.html web-app/service.html]
+--Error detail:
+
+Linting 3/3 files
+
+
+web-app/book.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 31:0 Found extra blank lines. 
+H021 41:20 Inline styles should be avoided. <div class="autocomp
+H021 53:20 Inline styles should be avoided. <div class="autocomp
+H014 104:0 Found extra blank lines. 
+H014 110:0 Found extra blank lines. 
+H014 151:0 Found extra blank lines. 
+H014 295:0 Found extra blank lines. 
+H014 298:0 Found extra blank lines. 
+
+web-app/index.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 11:0 Found extra blank lines. 
+H021 15:4 Inline styles should be avoided. <i class="fas fa-pla
+
+web-app/service.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 30:0 Found extra blank lines. 
+H014 57:0 Found extra blank lines. 
+H014 94:0 Found extra blank lines. 
+H014 97:0 Found extra blank lines. 
+
+Linted 3 files, found 17 errors.
+
+
+
+[31m❌ Linted [HTML] files with [htmlhint]: Found 6 error(s) and 0 warning(s) - (1.03s)[0m
+- Using [htmlhint v1.9.2] https://megalinter.io/10.2.0/descriptors/html_htmlhint
+- MegaLinter key: [HTML_HTMLHINT]
+- Rules config: [.htmlhintrc]
+- Number of files analyzed: [3]
+- CWD: [/tmp/lint]
+- Command: [htmlhint --config /action/lib/.automation/.htmlhintrc web-app/book.html web-app/index.html web-app/service.html]
+--Error detail:
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   /tmp/lint/web-app/book.html
+[37m      L72 |[90m...-lg btn-primary btn-block" type="button" id="findFlights">Find</button>[39m
+[37m                                                      ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+[37m      L97 |[90m                    <tbody id="flightsTblBody">[39m
+[37m                                     ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   /tmp/lint/web-app/index.html
+[37m      L18 |[90m    <input type="email" id="inputEmail" class="form-control" placeholder="Email address" required="" ...[39m
+[37m                                  ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+[37m      L21 |[90m    <input type="password" id="inputPassword" class="form-control" placeholder="Password" required=""[39m
+[37m                                     ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   /tmp/lint/web-app/service.html
+[37m      L40 |[90m                <pre id="mysqlStart">Loading..</pre>[39m
+[37m                               ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+[37m      L50 |[90m                <pre id="apacheStart">Loading..</pre>[39m
+[37m                               ^ [31mThe id and class attribute values must be in lowercase and split by a dash. (id-class-value)[39m
+
+Scanned 3 files, found 6 errors in 3 files (67 ms)
+
+
+[31m❌ Linted [JAVASCRIPT] files with [standard]: Found 1 error(s) and 0 warning(s) - (5.1s)[0m
+- Using [standard v17.1.2] https://megalinter.io/10.2.0/descriptors/javascript_standard
+- MegaLinter key: [JAVASCRIPT_STANDARD]
+- Rules config: identified by [standard]
+- Number of files analyzed: [3]
+- CWD: [/tmp/lint]
+- Command: [standard web-app/js/util.js web-app/vendor/autocomp.js web-app/vendor/typeahead.bundle.min.js]
+--Error detail:
+standard: Use JavaScript Standard Style (https://standardjs.com)
+standard: Some warnings are present which will be errors in the next version (https://standardjs.com)
+standard: Run `standard --fix` to automatically fix some problems.
+  /tmp/lint/web-app/js/util.js:1:1: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/js/util.js:1:55: Extra semicolon. (semi)
+  /tmp/lint/web-app/js/util.js:2:1: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/js/util.js:2:5: 'URL' is assigned a value but never used. (no-unused-vars)
+  /tmp/lint/web-app/js/util.js:2:55: Operator '+' must be spaced. (space-infix-ops)
+  /tmp/lint/web-app/js/util.js:2:63: Extra semicolon. (semi)
+  /tmp/lint/web-app/js/util.js:3:1: Expected space or tab after '//' in comment. (spaced-comment)
+  /tmp/lint/web-app/js/util.js:4:1: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/js/util.js:4:5: 'URL_STATUS' is assigned a value but never used. (no-unused-vars)
+  /tmp/lint/web-app/js/util.js:4:63: Extra semicolon. (semi)
+  /tmp/lint/web-app/js/util.js:4:64: Newline required at end of file but not found. (eol-last)
+  /tmp/lint/web-app/vendor/autocomp.js:1:10: 'autocomplete' is defined but never used. (no-unused-vars)
+  /tmp/lint/web-app/vendor/autocomp.js:1:22: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:2:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:2:5: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:2:5: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:4:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:4:5: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:4:21: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:5:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:5:5: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:5:5: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:6:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:6:26: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:6:43: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:7:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:7:9: Split initialized 'var' declarations into multiple statements. (one-var)
+  /tmp/lint/web-app/vendor/autocomp.js:7:9: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:7:38: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:8:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:8:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:8:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:9:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:9:24: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:10:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:10:33: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:10:34: Requires a space before '}'. (block-spacing)
+  /tmp/lint/web-app/vendor/autocomp.js:11:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:11:26: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:12:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:12:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:12:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:13:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:13:36: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:13:42: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:14:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:14:24: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:14:40: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:14:60: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:15:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:15:24: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:15:33: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:15:54: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:16:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:16:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:16:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:17:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:17:39: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:18:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:18:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:18:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:19:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:20:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:20:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:20:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:21:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:21:60: Expected '===' and instead saw '=='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:22:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:22:17: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:22:17: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:23:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:23:44: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:23:50: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:24:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:24:17: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:24:17: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:25:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:25:31: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:25:75: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:25:86: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:26:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:26:57: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:27:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:27:17: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:27:17: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:28:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:28:78: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:29:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:29:17: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:29:17: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:30:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:30:36: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:30:53: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:31:1: Expected indentation of 10 spaces but found 20. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:31:21: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:31:21: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:32:1: Expected indentation of 10 spaces but found 20. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:32:59: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:32:76: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:33:1: Expected indentation of 10 spaces but found 20. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:33:21: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:33:21: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:35:1: Expected indentation of 10 spaces but found 20. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:35:36: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:36:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:36:19: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:37:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:37:33: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:38:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:39:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:40:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:40:7: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:41:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:41:5: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:41:5: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:42:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:42:26: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:42:45: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:43:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:43:9: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:43:51: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:43:71: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:44:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:44:43: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:44:49: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:45:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:45:23: Expected '===' and instead saw '=='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:46:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:46:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:46:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:48:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:48:27: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:49:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:49:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:49:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:50:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:50:25: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:51:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:51:30: Expected '===' and instead saw '=='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:51:39: Expected space or tab after '//' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:52:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:52:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:52:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:54:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:54:27: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:55:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:55:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:55:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:56:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:56:25: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:57:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:57:30: Expected '===' and instead saw '=='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:58:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:58:13: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:58:13: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:59:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:59:31: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:60:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:61:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:61:17: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:61:17: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:62:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:62:47: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:63:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:64:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:65:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:65:7: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:66:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:66:23: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:67:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:67:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:67:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:68:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:68:29: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:69:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:69:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:69:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:70:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:70:24: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:71:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:71:55: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:72:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:72:60: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:73:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:73:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:73:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:74:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:74:39: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:74:61: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:75:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:76:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:76:26: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:77:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:77:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:77:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:78:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:78:14: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:79:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:79:35: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:79:57: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:80:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:81:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:82:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:82:27: Missing space before function parentheses. (space-before-function-paren)
+  /tmp/lint/web-app/vendor/autocomp.js:83:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:83:9: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:83:9: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:85:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:85:9: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:85:49: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:85:70: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:86:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:86:14: Unexpected var, use let or const instead. (no-var) (warning)
+  /tmp/lint/web-app/vendor/autocomp.js:87:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:87:23: Expected '!==' and instead saw '!='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:87:40: Expected '!==' and instead saw '!='. (eqeqeq)
+  /tmp/lint/web-app/vendor/autocomp.js:88:1: Expected indentation of 8 spaces but found 16. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:88:50: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:89:1: Expected indentation of 6 spaces but found 12. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:90:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:91:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:92:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:92:5: Expected exception block, space or tab after '/*' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:92:5: Expected space or tab before '*/' in comment. (spaced-comment)
+  /tmp/lint/web-app/vendor/autocomp.js:93:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:93:31: Strings must use singlequote. (quotes)
+  /tmp/lint/web-app/vendor/autocomp.js:94:1: Expected indentation of 4 spaces but found 8. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:94:32: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:95:1: Expected indentation of 2 spaces but found 4. (indent)
+  /tmp/lint/web-app/vendor/autocomp.js:95:7: Extra semicolon. (semi)
+  /tmp/lint/web-app/vendor/autocomp.js:96:2: Newline required at end of file but not found. (eol-last)
+  /tmp/lint/web-app/vendor/typeahead.bundle.min.js:0:0: File ignored because of a matching ignore pattern. Use "--no-ignore" to override. (null) (warning)
+
+
+[33m⚠️ Linted [MARKDOWN] files with [markdownlint]: Found 6 non blocking error(s) and 0 non blocking warning(s) - (1.32s)[0m
+- Using [markdownlint v0.49.1] https://megalinter.io/10.2.0/descriptors/markdown_markdownlint
+- MegaLinter key: [MARKDOWN_MARKDOWNLINT]
+- Rules config: [.markdownlint.json]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [markdownlint -c /action/lib/.automation/.markdownlint.json README.md]
+--Error detail:
+README.md:3:76 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+README.md:9:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+README.md:11:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+README.md:16:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000"]
+README.md:18:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000/book.htm..."]
+README.md:20:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000/service...."]
+
+
+[32m✅ Linted [MARKDOWN] files with [markdown-table-formatter] successfully - (0.69s)[0m
+- Using [markdown-table-formatter v1.7.0] https://megalinter.io/10.2.0/descriptors/markdown_markdown_table_formatter
+- MegaLinter key: [MARKDOWN_MARKDOWN_TABLE_FORMATTER]
+- Rules config: identified by [markdown-table-formatter]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [markdown-table-formatter --check README.md]
+
+[31m❌ Linted [PHP] files with [phpcs]: Found 199 error(s) and 199 warning(s) - (0.99s)[0m
+- Using [phpcs v4.0.4] https://megalinter.io/10.2.0/descriptors/php_phpcs
+- MegaLinter key: [PHP_PHPCS]
+- Rules config: [phpcs.xml]
+- Number of files analyzed: [2]
+- CWD: [/tmp/lint]
+- Command: [phpcs --standard=/action/lib/.automation/phpcs.xml api/API.php api/database.php]
+--Error detail:
+
+FILE: /tmp/lint/api/API.php
+--------------------------------------------------------------------------------
+FOUND 192 ERRORS AND 6 WARNINGS AFFECTING 57 LINES
+--------------------------------------------------------------------------------
+   1 | WARNING | [ ] A file should declare new symbols (classes, functions,
+     |         |     constants, etc.) and cause no other side effects, or it
+     |         |     should execute logic with side effects, but should not do
+     |         |     both. The first symbol is defined on line 18 and the first
+     |         |     side effect is on line 2.
+   1 | ERROR   | [x] Header blocks must be separated by a single blank line
+   4 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+   4 | ERROR   | [x] Expected at least 1 space before "=="; 0 found
+   4 | ERROR   | [x] Expected at least 1 space after "=="; 0 found
+   4 | ERROR   | [x] Expected 1 space after closing parenthesis; found 0
+   5 | ERROR   | [x] Expected 1 space after SWITCH keyword; 0 found
+   5 | ERROR   | [x] Expected 1 space after closing parenthesis; found 0
+   6 | ERROR   | [x] The CASE body must start on the line following the
+     |         |     statement
+   6 | ERROR   | [x] Terminating statement must be on a line by itself
+   6 | ERROR   | [x] Closing brace must be on a line by itself
+   6 | ERROR   | [x] Each PHP statement must be on a line by itself
+   7 | ERROR   | [x] The CASE body must start on the line following the
+     |         |     statement
+   7 | ERROR   | [x] Terminating statement must be on a line by itself
+   7 | ERROR   | [x] Closing brace must be on a line by itself
+   7 | ERROR   | [x] Each PHP statement must be on a line by itself
+   8 | ERROR   | [x] The CASE body must start on the line following the
+     |         |     statement
+   8 | ERROR   | [x] Terminating statement must be on a line by itself
+   8 | ERROR   | [x] Closing brace must be on a line by itself
+   8 | ERROR   | [x] Each PHP statement must be on a line by itself
+   9 | ERROR   | [x] The DEFAULT body must start on the line following the
+     |         |     statement
+   9 | ERROR   | [x] Terminating statement must be on a line by itself
+   9 | ERROR   | [x] Closing brace must be on a line by itself
+  11 | ERROR   | [x] Expected 1 space after closing brace; newline found
+  12 | ERROR   | [x] Expected 1 space after ELSE keyword; 0 found
+  14 | ERROR   | [x] Blank line found at end of control structure
+  18 | ERROR   | [x] Opening brace should be on a new line
+  21 | ERROR   | [x] Expected 1 space after SWITCH keyword; 0 found
+  21 | ERROR   | [x] Expected 1 space after closing parenthesis; found 0
+  23 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  23 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  23 | WARNING | [ ] Line exceeds 120 characters; contains 144 characters
+  26 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+  27 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  27 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  27 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  27 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  27 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  27 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  28 | ERROR   | [x] No space found after comma in argument list
+  29 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  30 | ERROR   | [x] Expected 1 space after closing brace; newline found
+  32 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  32 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  32 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  32 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  32 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  32 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  33 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  33 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  33 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  33 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  33 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  33 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  38 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  38 | WARNING | [ ] Line exceeds 120 characters; contains 240 characters
+  41 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+  42 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  42 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  42 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  42 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  42 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  42 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  43 | ERROR   | [x] No space found after comma in argument list
+  44 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  45 | ERROR   | [x] Expected 1 space after closing brace; newline found
+  47 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  47 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  47 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  47 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  47 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  47 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  48 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  48 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  48 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  48 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  48 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  48 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  54 | ERROR   | [x] Opening brace should be on a new line
+  57 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  57 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  57 | WARNING | [ ] Line exceeds 120 characters; contains 130 characters
+  61 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+  62 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  62 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  63 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  63 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  66 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+  66 | ERROR   | [x] Expected 0 spaces after opening bracket; 1 found
+  66 | ERROR   | [x] Expected 0 spaces before closing bracket; 1 found
+  67 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  67 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  69 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  69 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  69 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  69 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  69 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  69 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  70 | ERROR   | [x] No space found after comma in argument list
+  71 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  72 | ERROR   | [x] Expected 1 space after closing brace; newline found
+  74 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  74 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  74 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  74 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  74 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  74 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  75 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  75 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  75 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  75 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  75 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  75 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  80 | ERROR   | [x] Opening brace should be on a new line
+  83 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  83 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  83 | WARNING | [ ] Line exceeds 120 characters; contains 127 characters
+  87 | ERROR   | [x] Expected 1 space after IF keyword; 0 found
+  88 | WARNING | [ ] Line exceeds 120 characters; contains 135 characters
+  91 | ERROR   | [x] Expected 1 space after closing parenthesis; found 0
+  92 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  92 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  92 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  92 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  92 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  92 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  93 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  93 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  93 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  93 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  93 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  93 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  94 | ERROR   | [x] Expected 1 space after closing brace; newline found
+  95 | ERROR   | [x] Expected 1 space after ELSE keyword; 0 found
+  96 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  96 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  96 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  96 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  96 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+  96 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+  97 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+  97 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+  97 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  97 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  97 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+  97 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+  98 | ERROR   | [x] Blank line found at end of control structure
+ 100 | ERROR   | [x] Expected 1 space after closing brace; newline found
+ 102 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+ 102 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+ 102 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+ 102 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+ 102 | ERROR   | [x] Expected at least 1 space before "=>"; 0 found
+ 102 | ERROR   | [x] Expected at least 1 space after "=>"; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space before "="; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space after "="; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space before "."; 0 found
+ 103 | ERROR   | [x] Expected at least 1 space after "."; 0 found
+ 109 | ERROR   | [x] A closing tag is not permitted at the end of a PHP file
+--------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 192 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+--------------------------------------------------------------------------------
+
+
+FILE: /tmp/lint/api/database.php
+------------------------------------------------------------------------------
+FOUND 7 ERRORS AFFECTING 5 LINES
+------------------------------------------------------------------------------
+  1 | ERROR | [x] Header blocks must be separated by a single blank line
+  7 | ERROR | [x] Expected 1 space after TRY keyword; 0 found
+  8 | ERROR | [x] Spaces must be used to indent lines; tabs are not allowed
+  9 | ERROR | [x] Expected 1 space after CATCH keyword; 0 found
+  9 | ERROR | [x] Expected 1 space after closing parenthesis; found 0
+ 10 | ERROR | [x] Spaces must be used to indent lines; tabs are not allowed
+ 10 | ERROR | [x] Space after opening parenthesis of function call prohibited
+------------------------------------------------------------------------------
+PHPCBF CAN FIX THE 7 MARKED SNIFF VIOLATIONS AUTOMATICALLY
+------------------------------------------------------------------------------
+
+Time: 376ms; Memory: 8MB
+
+
+[31m❌ Linted [PHP] files with [php-cs-fixer]: Found 1 error(s) and 0 warning(s) - (1.53s)[0m
+- Using [php-cs-fixer v3.95.27] https://megalinter.io/10.2.0/descriptors/php_php_cs_fixer
+- MegaLinter key: [PHP_PHPCSFIXER]
+- Rules config: [.php-cs-fixer.dist.php]
+- CWD: [/tmp/lint]
+- Command: [php-cs-fixer fix --dry-run --verbose --show-progress=none --config /tmp/lint/megalinter-reports/php-cs-fixer-config.php]
+[Excluded directories] Generated /tmp/lint/megalinter-reports/php-cs-fixer-config.php chaining /action/lib/.automation/.php-cs-fixer.dist.php with EXCLUDED_DIRECTORIES as Finder exclusions (disable with PHP_PHPCSFIXER_FORWARD_EXCLUDED_DIRECTORIES: false)
+[Project paths] .php-cs-fixer.dist.php defines the paths to analyze, so . is not added to the command line
+--Error detail:
+[30;43mUnable to determine minimum PHP version supported by your project from composer.json: Failed to read file "composer.json".[39;49m
+[30;43mIf you need help while solving warnings, ask at https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/discussions/, we will help you![39;49m
+
+PHP CS Fixer [32m3.95.27[39m [32mAdalbertus[39m by [33mFabien Potencier[39m, [33mDariusz Ruminski[39m and [33mcontributors[39m.
+PHP runtime: [32m8.4.27[39m
+Loaded config [33mdefault[39m from "/tmp/lint/megalinter-reports/php-cs-fixer-config.php".
+Running analysis on 15 cores with 10 files per process.
+   1) ./api/API.php ([33msingle_space_around_construct, function_declaration, method_argument_space, spaces_inside_parentheses, concat_space, no_multiple_statements_per_line, braces_position, statement_indentation, binary_operator_spaces[39m)
+   2) ./api/database.php ([33mindentation_type, single_space_around_construct, spaces_inside_parentheses, blank_line_after_opening_tag, braces_position[39m)
+
+Found 2 of 2 files that can be fixed in 0.150 seconds, 16.00 MB memory used
+
+
+[32m✅ Linted [PHP] files with [phplint] successfully - (0.69s)[0m
+- Using [phplint v9.8.0] https://megalinter.io/10.2.0/descriptors/php_phplint
+- MegaLinter key: [PHP_PHPLINT]
+- Rules config: [.phplint.yml]
+- Number of files analyzed: [2]
+- CWD: [/tmp/lint]
+- Command: [phplint -c /action/lib/.automation/.phplint.yml api/API.php api/database.php]
+
+[31m❌ Linted [PHP] files with [phpstan]: Found 1 error(s) and 0 warning(s) - (6.59s)[0m
+- Using [phpstan v2.3.2] https://megalinter.io/10.2.0/descriptors/php_phpstan
+- MegaLinter key: [PHP_PHPSTAN]
+- Rules config: [phpstan.neon.dist]
+- Number of files analyzed: [2]
+- CWD: [/tmp/lint]
+- Command: [phpstan analyse --no-progress --no-ansi --memory-limit 1G -c /action/lib/.automation/phpstan.neon.dist api/API.php api/database.php]
+--Error detail:
+ ------ -------------------------------------------------------------------- 
+  Line   API.php                                                             
+ ------ -------------------------------------------------------------------- 
+  110    File ends with a trailing whitespace. This may cause problems when  
+         running the code in the web browser. Remove the closing ?> mark or  
+         remove the whitespace.                                              
+         🪪  whitespace.fileEnd                                              
+ ------ -------------------------------------------------------------------- 
+
+
+ [ERROR] Found 1 error                                                          
+
+
+
+[31m❌ Linted [PHP] files with [psalm]: Found 30 error(s) and 0 warning(s) - (6.4s)[0m
+- Using [psalm vPsalm.6.20.1@] https://megalinter.io/10.2.0/descriptors/php_psalm
+- MegaLinter key: [PHP_PSALM]
+- Rules config: [psalm.xml]
+- Number of files analyzed: [2]
+- CWD: [/tmp/lint]
+- Command: [psalm --output-format=console --config=/action/lib/.automation/psalm.xml api/API.php api/database.php]
+--Error detail:
+
+Running on PHP 8.4.27, Psalm 6.20.1@376425b8e67b79773add388e16b4f6be5693dc87.
+
+JIT acceleration: OFF
+You can enable JIT acceleration (experimental) with --force-jit.
+
+Target PHP version: 8.4 (inferred from current PHP version).
+
+
+Scanning files...
+
+Analyzing files...
+
+EE
+
+[0;31mERROR[0m: MissingReturnType - ]8;;file:///tmp/lint/api/API.php#L18\../../../tmp/lint/api/[1;31mAPI.php:18:10[0m]8;;\ - Method Get does not have a return type, expecting void (see https://psalm.dev/050)
+function [97;41mGet[0m(){
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L23\../../../tmp/lint/api/[1;31mAPI.php:23:86[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.[97;41m$_GET['search'][0m.'%" or code like "%'.$_GET['search'].'%"');
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L23\../../../tmp/lint/api/[1;31mAPI.php:23:123[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.$_GET['search'].'%" or code like "%'.[97;41m$_GET['search'][0m.'%"');
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/API.php#L25\../../../tmp/lint/api/[1;31mAPI.php:25:43[0m]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+            $results = $records->fetchAll([97;41mPDO[0m::FETCH_ASSOC);
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L33\../../../tmp/lint/api/[1;31mAPI.php:33:30[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+                $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L38\../../../tmp/lint/api/[1;31mAPI.php:38:104[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.[97;41m$_GET['date'][0m.'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L38\../../../tmp/lint/api/[1;31mAPI.php:38:159[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.[97;41m$_GET['date'][0m.'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L38\../../../tmp/lint/api/[1;31mAPI.php:38:195[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.[97;41m$_GET['from'][0m.' and airport_to='.$_GET['to']);
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L38\../../../tmp/lint/api/[1;31mAPI.php:38:228[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.[97;41m$_GET['to'][0m);
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/API.php#L40\../../../tmp/lint/api/[1;31mAPI.php:40:43[0m]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+            $results = $records->fetchAll([97;41mPDO[0m::FETCH_ASSOC);
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L48\../../../tmp/lint/api/[1;31mAPI.php:48:30[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+                $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: MissingReturnType - ]8;;file:///tmp/lint/api/API.php#L54\../../../tmp/lint/api/[1;31mAPI.php:54:10[0m]8;;\ - Method Login does not have a return type, expecting void (see https://psalm.dev/050)
+function [97;41mLogin[0m(){
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L57\../../../tmp/lint/api/[1;31mAPI.php:57:72[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.[97;41m$_GET['email'][0m.'" and password= "'.md5($_GET['pass']).'"');
+
+
+[0;31mERROR[0m: PossiblyInvalidArgument - ]8;;file:///tmp/lint/api/API.php#L57\../../../tmp/lint/api/[1;31mAPI.php:57:111[0m]8;;\ - Argument 1 of md5 expects string, but possibly different type non-empty-array<int|non-empty-string, array<int|non-empty-string, mixed>|string>|string provided (see https://psalm.dev/092)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.$_GET['email'].'" and password= "'.md5([97;41m$_GET['pass'][0m).'"');
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/API.php#L59\../../../tmp/lint/api/[1;31mAPI.php:59:35[0m]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+    $results = $records->fetchAll([97;41mPDO[0m::FETCH_ASSOC);
+
+
+[0;31mERROR[0m: InvalidScalarArgument - ]8;;file:///tmp/lint/api/API.php#L62\../../../tmp/lint/api/[1;31mAPI.php:62:20[0m]8;;\ - Argument 1 of md5 expects string, but int provided (see https://psalm.dev/012)
+        $token=md5([97;41mrand()[0m);
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L63\../../../tmp/lint/api/[1;31mAPI.php:63:73[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "UPDATE passengers SET token='".$token."' where email='".[97;41m$_GET['email'][0m."'";
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L75\../../../tmp/lint/api/[1;31mAPI.php:75:22[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+        $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: MissingReturnType - ]8;;file:///tmp/lint/api/API.php#L80\../../../tmp/lint/api/[1;31mAPI.php:80:10[0m]8;;\ - Method Book does not have a return type, expecting void (see https://psalm.dev/050)
+function [97;41mBook[0m(){
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L83\../../../tmp/lint/api/[1;31mAPI.php:83:70[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.([97;41m$_GET['passenger'][0m).'" and token="'.($_GET['token']).'"');
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L83\../../../tmp/lint/api/[1;31mAPI.php:83:107[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.($_GET['passenger']).'" and token="'.([97;41m$_GET['token'][0m).'"');
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/API.php#L85\../../../tmp/lint/api/[1;31mAPI.php:85:35[0m]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+    $results = $records->fetchAll([97;41mPDO[0m::FETCH_ASSOC);
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L88\../../../tmp/lint/api/[1;31mAPI.php:88:78[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "INSERT INTO bookings (passenger, flight,status) VALUES ('" . [97;41m$_GET['passenger'][0m . "','" . $_GET['flight'] . "', 'OK')";
+
+
+[0;31mERROR[0m: PossiblyInvalidOperand - ]8;;file:///tmp/lint/api/API.php#L88\../../../tmp/lint/api/[1;31mAPI.php:88:107[0m]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "INSERT INTO bookings (passenger, flight,status) VALUES ('" . $_GET['passenger'] . "','" . [97;41m$_GET['flight'][0m . "', 'OK')";
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L93\../../../tmp/lint/api/[1;31mAPI.php:93:26[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+            $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L97\../../../tmp/lint/api/[1;31mAPI.php:97:26[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+            $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: PossiblyFalseOperand - ]8;;file:///tmp/lint/api/API.php#L103\../../../tmp/lint/api/[1;31mAPI.php:103:22[0m]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+        $jsonObj="[".[97;41mjson_encode($obj)[0m."]";
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/database.php#L8\../../../tmp/lint/api/[1;31mdatabase.php:8:14[0m]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+	$conn = new [97;41mPDO[0m("mysql:host=$server;dbname=$database;", $username, $password);
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/database.php#L9\../../../tmp/lint/api/[1;31mdatabase.php:9:9[0m]8;;\ - Class, interface or enum named PDOException does not exist (see https://psalm.dev/019)
+} catch([97;41mPDOException[0m $e){
+
+
+[0;31mERROR[0m: UndefinedClass - ]8;;file:///tmp/lint/api/database.php#L10\../../../tmp/lint/api/[1;31mdatabase.php:10:31[0m]8;;\ - Class, interface or enum named PDOException does not exist (see https://psalm.dev/019)
+	die( "Connection failed: " . [97;41m$e[0m->getMessage());
+
+
+------------------------------
+[0;31m30 errors[0m found
+------------------------------
+37 other issues found.
+You can display them with [30;48;5;195m--show-info=true[0m
+------------------------------
+Psalm can automatically fix 3 of these issues.
+Run Psalm again with 
+[30;48;5;195m--alter --issues=MissingReturnType --dry-run[0m
+to see what it can fix.
+------------------------------
+
+Checks took 2.91 seconds and used 48.338MB of memory
+Psalm was able to infer types for 76.7296% of the codebase
+
+To whom it may concern: Psalm cannot detect unused issue handler suppressions when
+analyzing individual files and folders or running in diff mode. Run on the full
+project with diff mode off to enable unused issue handler detection.
+
+
+[32m✅ Linted [REPOSITORY] files with [betterleaks] successfully - (1.23s)[0m
+- Using [betterleaks v1.7.3] https://megalinter.io/10.2.0/descriptors/repository_betterleaks
+- MegaLinter key: [REPOSITORY_BETTERLEAKS]
+- Rules config: identified by [betterleaks]
+- CWD: [/tmp/lint]
+- Command: [betterleaks --redact --verbose dir -c /tmp/lint/megalinter-reports/betterleaks-config.toml .]
+[Excluded directories] Generated /tmp/lint/megalinter-reports/betterleaks-config.toml extending the default ruleset with EXCLUDED_DIRECTORIES as allowlist paths (disable with REPOSITORY_BETTERLEAKS_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[31m❌ Linted [REPOSITORY] files with [checkov]: Found 1 error(s) and 0 warning(s) - (26.02s)[0m
+- Using [checkov v3.3.30] https://megalinter.io/10.2.0/descriptors/repository_checkov
+- MegaLinter key: [REPOSITORY_CHECKOV]
+- Rules config: [.checkov.yml]
+- CWD: [/tmp/lint]
+- Command: [checkov --config-file /action/lib/.automation/.checkov.yml --skip-path .git --skip-path megalinter-reports --directory . --skip-framework secrets]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to checkov through --skip-path (disable with REPOSITORY_CHECKOV_FORWARD_EXCLUDED_DIRECTORIES: false)
+--Error detail:
+dockerfile scan results:
+
+Passed checks: 107, Failed checks: 1, Skipped checks: 0
+
+Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
+	FAILED for resource: /Dockerfile.
+	File: /Dockerfile:1-17
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
+
+		1  | FROM php:7.3-apache
+		2  | 
+		3  | #RUN mkdir /var/www/html/flybook
+		4  | COPY ./web-app/ /var/www/html/ 
+		5  | COPY ./api/ /var/www/html/api/
+		6  | #COPY ./cgi-bin/status_check.cgi /usr/lib/cgi-bin/status_check.cgi
+		7  | COPY ./cgi-bin/ /usr/lib/cgi-bin/
+		8  | RUN chmod +x /usr/lib/cgi-bin/status_check
+		9  | 
+		10 | RUN docker-php-ext-install pdo_mysql
+		11 | RUN a2enmod rewrite
+		12 | RUN a2enmod cgi
+		13 | RUN service apache2 restart
+		14 | RUN chown -R www-data:www-data /var/www
+		15 | #RUN ln -s /etc/apache2/mods-available/cgi.load /etc/apache2/mods-enabled/
+		16 | 
+		17 | EXPOSE 80
+
+
+
+
+[31m❌ Linted [REPOSITORY] files with [devskim]: Found 9 error(s) and 1 warning(s) - (3.83s)[0m
+- Using [devskim v1.0.70] https://megalinter.io/10.2.0/descriptors/repository_devskim
+- MegaLinter key: [REPOSITORY_DEVSKIM]
+- Rules config: [.devskim.json]
+- CWD: [/tmp/lint]
+- Command: [devskim analyze --options-json /action/lib/.automation/.devskim.json -g **/.git/**,**/megalinter-reports/**,**/bin/** -E --source-code .]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to devskim through -g (disable with REPOSITORY_DEVSKIM_FORWARD_EXCLUDED_DIRECTORIES: false)
+--Error detail:
+{"$schema":"https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.6.json","version":"2.1.0","runs":[{"tool":{"driver":{"name":"devskim","fullName":"Microsoft DevSkim Command Line Interface","version":"1.0.70+d69541fde7","informationUri":"https://github.com/microsoft/DevSkim/","rules":[{"id":"DS172411","name":"ReviewSettimeoutForUntrustedData","fullDescription":{"text":"Review setTimeout for untrusted data: If untrusted data (data from HTTP requests, user submitted files, etc.) is included in an setTimeout statement it can allow an attacker to inject their own code."},"help":{"text":"Edit the setTimeout so that no untrusted data is included. If untrusted data is absolutely necessary a great deal of care should be taken to ensure it is properly escaped so that it cannot be executed. This is not as simple as just escaping quotes.","markdown":"Edit the setTimeout so that no untrusted data is included. If untrusted data is absolutely necessary a great deal of care should be taken to ensure it is properly escaped so that it cannot be executed. This is not as simple as just escaping quotes. Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS172411.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS172411.md) for additional guidance on this issue."},"shortDescription":{"text":"If untrusted data (data from HTTP requests, user submitted files, etc.) is included in an setTimeout statement it can allow an attacker to inject their own code."},"defaultConfiguration":{"level":"note"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS172411.md","properties":{"precision":"high","problem.severity":"recommendation","DevSkimSeverity":"ManualReview","DevSkimConfidence":"High"}},{"id":"DS173237","name":"DoNotStoreTokensOrKeysInSourceCode","fullDescription":{"text":"Do not store tokens or keys in source code.: A token or key was found in source code. If this represents a secret, it should be moved somewhere else."},"help":{"text":"A token or key was found in source code. If this represents a secret, it should be moved somewhere else.","markdown":"Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS173237.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS173237.md) for additional guidance on this issue."},"shortDescription":{"text":"A token or key was found in source code. If this represents a secret, it should be moved somewhere else."},"defaultConfiguration":{"level":"error"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS173237.md","properties":{"precision":"medium","problem.severity":"warning","DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"id":"DS141863","name":"BannedCFunctionDetectedStrcat","fullDescription":{"text":"Banned C function detected (strcat): If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"help":{"text":"Use strcat_s or strlcat if possible. strncat's size parameter excludes the null terminator, which leads to frequent mistakes","markdown":"Use strcat_s or strlcat if possible. strncat's size parameter excludes the null terminator, which leads to frequent mistakes Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS141863.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS141863.md) for additional guidance on this issue."},"shortDescription":{"text":"If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"defaultConfiguration":{"level":"error"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS141863.md","properties":{"precision":"high","problem.severity":"warning","DevSkimSeverity":"Important","DevSkimConfidence":"High"}},{"id":"DS154189","name":"BannedCFunctionDetected","fullDescription":{"text":"Banned C function detected: These functions are historically error-prone and have been associated with a significant number of vulnerabilities. Most of these functions have safer alternatives, such as replacing 'strcpy' with 'strlcpy' or 'strcpy_s'."},"help":{"text":"These functions are historically error-prone and have been associated with a significant number of vulnerabilities. Most of these functions have safer alternatives, such as replacing 'strcpy' with 'strlcpy' or 'strcpy_s'.","markdown":"Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS154189.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS154189.md) for additional guidance on this issue."},"shortDescription":{"text":"These functions are historically error-prone and have been associated with a significant number of vulnerabilities. Most of these functions have safer alternatives, such as replacing 'strcpy' with 'strlcpy' or 'strcpy_s'."},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS154189.md","properties":{"precision":"high","problem.severity":"warning","DevSkimSeverity":"Moderate","DevSkimConfidence":"High"},"defaultConfiguration":{"level":"warning"}},{"id":"DS126858","name":"WeakbrokenHashAlgorithm","fullDescription":{"text":"Weak/Broken Hash Algorithm: A weak or broken hash algorithm was detected."},"help":{"text":"Consider switching to use SHA-256 or SHA-512 instead.","markdown":"Consider switching to use SHA-256 or SHA-512 instead. Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS126858.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS126858.md) for additional guidance on this issue."},"shortDescription":{"text":"A weak or broken hash algorithm was detected."},"defaultConfiguration":{"level":"error"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS126858.md","properties":{"precision":"high","problem.severity":"error","DevSkimSeverity":"Critical","DevSkimConfidence":"High"}},{"id":"DS187371","name":"AWeakCipherModeOfOperationWasUsed","fullDescription":{"text":"A weak cipher mode of operation was used: A potentially weak cipher mode of operation was used."},"help":{"text":"Consider using CBC, CTR, or GCM.","markdown":"Consider using CBC, CTR, or GCM. Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS182720.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS182720.md) for additional guidance on this issue."},"shortDescription":{"text":"A potentially weak cipher mode of operation was used."},"defaultConfiguration":{"level":"error"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS182720.md","properties":{"precision":"medium","problem.severity":"warning","DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"id":"DS162092","name":"DoNotLeaveDebugCodeInProduction","fullDescription":{"text":"Do not leave debug code in production: Accessing localhost could indicate debug code, or could hinder scaling."},"help":{"text":"Accessing localhost could indicate debug code, or could hinder scaling.","markdown":"Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS162092.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS162092.md) for additional guidance on this issue."},"shortDescription":{"text":"Accessing localhost could indicate debug code, or could hinder scaling."},"defaultConfiguration":{"level":"note"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS162092.md","properties":{"precision":"high","problem.severity":"recommendation","DevSkimSeverity":"ManualReview","DevSkimConfidence":"High"}},{"id":"DS148264","name":"DoNotUseWeaknoncryptographicRandomNumberGenerators","fullDescription":{"text":"Do not use weak/non-cryptographic random number generators: Use cryptographic random numbers generators for anything even close to a security function."},"help":{"text":"Replacements depend on language.","markdown":"Replacements depend on language. Visit [https://github.com/Microsoft/DevSkim/blob/main/guidance/DS148264.md](https://github.com/Microsoft/DevSkim/blob/main/guidance/DS148264.md) for additional guidance on this issue."},"shortDescription":{"text":"Use cryptographic random numbers generators for anything even close to a security function."},"defaultConfiguration":{"level":"error"},"helpUri":"https://github.com/Microsoft/DevSkim/blob/main/guidance/DS148264.md","properties":{"precision":"high","problem.severity":"warning","DevSkimSeverity":"Important","DevSkimConfidence":"High"}}]}},"results":[{"ruleId":"DS172411","level":"note","message":{"text":"Review setTimeout for untrusted data"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"web-app/vendor/typeahead.bundle.min.js"},"region":{"startLine":7,"startColumn":17586,"endLine":7,"endColumn":17611,"charOffset":17735,"charLength":25,"snippet":{"text":"setTimeout(function(){a()","rendered":{"text":"setTimeout(function(){a()","markdown":"`setTimeout(function(){a()`"}},"sourceLanguage":"javascript"}}}],"properties":{"tags":["JavaScript.DangerousFunctionCall","TypeScript.DangerousFunctionCall"],"DevSkimSeverity":"ManualReview","DevSkimConfidence":"High"}},{"ruleId":"DS141863","level":"error","message":{"text":"Banned C function detected (strcat)"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"region":{"startLine":13,"startColumn":19,"endLine":13,"endColumn":106,"charOffset":306,"charLength":87,"snippet":{"text":"strcat(t,\" | grep -v grep | head -n 1 | awk '{ print $1\\\" \\\"$3\\\" \\\"$2\\\" \\\"$5\\\" \\\"$4}'\")","rendered":{"text":"strcat(t,\" | grep -v grep | head -n 1 | awk '{ print $1\\\" \\\"$3\\\" \\\"$2\\\" \\\"$5\\\" \\\"$4}'\")","markdown":"`strcat(t,\" | grep -v grep | head -n 1 | awk '{ print $1\\\" \\\"$3\\\" \\\"$2\\\" \\\"$5\\\" \\\"$4}'\")`"}},"sourceLanguage":"cpp"}}}],"fixes":[{"description":{"text":"If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"artifactChanges":[{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"replacements":[{"deletedRegion":{"charOffset":306,"charLength":87},"insertedContent":{"text":"strcat_s(t, <size of t>, \" | grep -v grep | head -n 1 | awk '{ print $1\\\" \\\"$3\\\" \\\"$2\\\" \\\"$5\\\" \\\"$4}'\")"}}]}]},{"description":{"text":"If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"artifactChanges":[{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"replacements":[{"deletedRegion":{"charOffset":306,"charLength":87},"insertedContent":{"text":"strlcat(t, \" | grep -v grep | head -n 1 | awk '{ print $1\\\" \\\"$3\\\" \\\"$2\\\" \\\"$5\\\" \\\"$4}'\", <size of t>)"}}]}]}],"properties":{"tags":["API.DangerousAPI.BannedFunction"],"DevSkimSeverity":"Important","DevSkimConfidence":"High"}},{"ruleId":"DS148264","level":"error","message":{"text":"Do not use weak/non-cryptographic random number generators"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"api/API.php"},"region":{"startLine":62,"startColumn":19,"endLine":62,"endColumn":24,"charOffset":2177,"charLength":5,"snippet":{"text":"rand(","rendered":{"text":"rand(","markdown":"`rand(`"}},"sourceLanguage":"php"}}}],"properties":{"tags":["Cryptography.PRNG.Weak"],"DevSkimSeverity":"Important","DevSkimConfidence":"High"}},{"ruleId":"DS141863","level":"error","message":{"text":"Banned C function detected (strcat)"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"region":{"startLine":12,"startColumn":3,"endLine":12,"endColumn":18,"charOffset":270,"charLength":15,"snippet":{"text":"strcat(t,value)","rendered":{"text":"strcat(t,value)","markdown":"`strcat(t,value)`"}},"sourceLanguage":"cpp"}}}],"fixes":[{"description":{"text":"If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"artifactChanges":[{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"replacements":[{"deletedRegion":{"charOffset":270,"charLength":15},"insertedContent":{"text":"strcat_s(t, <size of t>, value)"}}]}]},{"description":{"text":"If the combination of strings is larger than the destination buffer, strcat will cbuffer overflow the destination buffer"},"artifactChanges":[{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"replacements":[{"deletedRegion":{"charOffset":270,"charLength":15},"insertedContent":{"text":"strlcat(t, value, <size of t>)"}}]}]}],"properties":{"tags":["API.DangerousAPI.BannedFunction"],"DevSkimSeverity":"Important","DevSkimConfidence":"High"}},{"ruleId":"DS126858","level":"error","message":{"text":"Weak/Broken Hash Algorithm"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"api/API.php"},"region":{"startLine":62,"startColumn":15,"endLine":62,"endColumn":18,"charOffset":2173,"charLength":3,"snippet":{"text":"md5","rendered":{"text":"md5","markdown":"`md5`"}},"sourceLanguage":"php"}}}],"fixes":[{"description":{"text":"A weak or broken hash algorithm was detected."},"artifactChanges":[{"artifactLocation":{"uri":"api/API.php"},"replacements":[{"deletedRegion":{"charOffset":2173,"charLength":3},"insertedContent":{"text":"sha512"}}]}]},{"description":{"text":"A weak or broken hash algorithm was detected."},"artifactChanges":[{"artifactLocation":{"uri":"api/API.php"},"replacements":[{"deletedRegion":{"charOffset":2173,"charLength":3},"insertedContent":{"text":"sha256"}}]}]}],"properties":{"tags":["Cryptography.BannedHashAlgorithm"],"DevSkimSeverity":"Critical","DevSkimConfidence":"High"}},{"ruleId":"DS126858","level":"error","message":{"text":"Weak/Broken Hash Algorithm"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"api/API.php"},"region":{"startLine":57,"startColumn":106,"endLine":57,"endColumn":109,"charOffset":1997,"charLength":3,"snippet":{"text":"md5","rendered":{"text":"md5","markdown":"`md5`"}},"sourceLanguage":"php"}}}],"fixes":[{"description":{"text":"A weak or broken hash algorithm was detected."},"artifactChanges":[{"artifactLocation":{"uri":"api/API.php"},"replacements":[{"deletedRegion":{"charOffset":1997,"charLength":3},"insertedContent":{"text":"sha512"}}]}]},{"description":{"text":"A weak or broken hash algorithm was detected."},"artifactChanges":[{"artifactLocation":{"uri":"api/API.php"},"replacements":[{"deletedRegion":{"charOffset":1997,"charLength":3},"insertedContent":{"text":"sha256"}}]}]}],"properties":{"tags":["Cryptography.BannedHashAlgorithm"],"DevSkimSeverity":"Critical","DevSkimConfidence":"High"}},{"ruleId":"DS173237","level":"error","message":{"text":"Do not store tokens or keys in source code."},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"sql/flybook.sql"},"region":{"startLine":4048,"startColumn":52,"endLine":4048,"endColumn":86,"charOffset":167789,"charLength":34,"snippet":{"text":"'a12dc5bac0376c86401ffa437cc24ade'","rendered":{"text":"'a12dc5bac0376c86401ffa437cc24ade'","markdown":"`'a12dc5bac0376c86401ffa437cc24ade'`"}},"sourceLanguage":"sql"}}}],"properties":{"tags":["Implementation.Privacy.Token"],"DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"ruleId":"DS173237","level":"error","message":{"text":"Do not store tokens or keys in source code."},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"sql/flybook.sql"},"region":{"startLine":4047,"startColumn":91,"endLine":4047,"endColumn":125,"charOffset":167700,"charLength":34,"snippet":{"text":"'d6e2d835ff1b2926ba7ae96058ecd116'","rendered":{"text":"'d6e2d835ff1b2926ba7ae96058ecd116'","markdown":"`'d6e2d835ff1b2926ba7ae96058ecd116'`"}},"sourceLanguage":"sql"}}}],"properties":{"tags":["Implementation.Privacy.Token"],"DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"ruleId":"DS173237","level":"error","message":{"text":"Do not store tokens or keys in source code."},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"sql/flybook.sql"},"region":{"startLine":4047,"startColumn":55,"endLine":4047,"endColumn":89,"charOffset":167664,"charLength":34,"snippet":{"text":"'dfd7c8cf918a11426b5e0996636b1229'","rendered":{"text":"'dfd7c8cf918a11426b5e0996636b1229'","markdown":"`'dfd7c8cf918a11426b5e0996636b1229'`"}},"sourceLanguage":"sql"}}}],"properties":{"tags":["Implementation.Privacy.Token"],"DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"ruleId":"DS162092","level":"note","message":{"text":"Do not leave debug code in production"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"web-app/js/util.js"},"region":{"startLine":4,"startColumn":25,"endLine":4,"endColumn":34,"charOffset":215,"charLength":9,"snippet":{"text":"localhost","rendered":{"text":"localhost","markdown":"`localhost`"}},"sourceLanguage":"javascript"}}}],"properties":{"tags":["Hygiene.Network.AccessingLocalhost"],"DevSkimSeverity":"ManualReview","DevSkimConfidence":"High"}},{"ruleId":"DS162092","level":"note","message":{"text":"Do not leave debug code in production"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"web-app/js/util.js"},"region":{"startLine":2,"startColumn":18,"endLine":2,"endColumn":27,"charOffset":74,"charLength":9,"snippet":{"text":"localhost","rendered":{"text":"localhost","markdown":"`localhost`"}},"sourceLanguage":"javascript"}}}],"properties":{"tags":["Hygiene.Network.AccessingLocalhost"],"DevSkimSeverity":"ManualReview","DevSkimConfidence":"High"}},{"ruleId":"DS187371","level":"error","message":{"text":"A weak cipher mode of operation was used"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"sql/flybook.sql"},"region":{"startLine":2966,"startColumn":37,"endLine":2966,"endColumn":40,"charOffset":112686,"charLength":3,"snippet":{"text":"CTS","rendered":{"text":"CTS","markdown":"`CTS`"}},"sourceLanguage":"sql"}}}],"properties":{"tags":["Cryptography.Symmetric.CipherMode.Weak"],"DevSkimSeverity":"Important","DevSkimConfidence":"Medium"}},{"ruleId":"DS154189","message":{"text":"Banned C function detected"},"locations":[{"physicalLocation":{"artifactLocation":{"uri":"cgi-bin/status_check.cpp"},"region":{"startLine":11,"startColumn":17,"endLine":11,"endColumn":23,"charOffset":243,"charLength":6,"snippet":{"text":"getenv","rendered":{"text":"getenv","markdown":"`getenv`"}},"sourceLanguage":"cpp"}}}],"properties":{"tags":["API.DangerousAPI.BannedFunction"],"DevSkimSeverity":"Moderate","DevSkimConfidence":"High"},"level":"warning"}],"columnKind":"utf16CodeUnits"}]}
+
+
+[32m✅ Linted [REPOSITORY] files with [dustilock] successfully - (0.07s)[0m
+- Using [dustilock v1.2.0] https://megalinter.io/10.2.0/descriptors/repository_dustilock
+- MegaLinter key: [REPOSITORY_DUSTILOCK]
+- Rules config: identified by [dustilock]
+- CWD: [/tmp/lint]
+- Command: [dustilock --recursive]
+
+[32m✅ Linted [REPOSITORY] files with [git_diff] successfully - (0.1s)[0m
+- Using [git_diff v2.54.0] https://megalinter.io/10.2.0/descriptors/repository_git_diff
+- MegaLinter key: [REPOSITORY_GIT_DIFF]
+- Rules config: identified by [git_diff]
+- CWD: [/tmp/lint]
+- Command: [git diff --check]
+
+[32m✅ Linted [REPOSITORY] files with [grype] successfully - (134.13s)[0m
+- Using [grype v0.121.0] https://megalinter.io/10.2.0/descriptors/repository_grype
+- MegaLinter key: [REPOSITORY_GRYPE]
+- Rules config: [.grype.yaml]
+- CWD: [/tmp/lint]
+- Command: [grype --config /action/lib/.automation/.grype.yaml --exclude **/.git --exclude **/megalinter-reports dir:.]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to grype through --exclude (disable with REPOSITORY_GRYPE_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[32m✅ Linted [REPOSITORY] files with [kingfisher] successfully - (9.33s)[0m
+- Using [kingfisher v2.14.0] https://megalinter.io/10.2.0/descriptors/repository_kingfisher
+- MegaLinter key: [REPOSITORY_KINGFISHER]
+- Rules config: identified by [kingfisher]
+- CWD: [/tmp/lint]
+- Command: [kingfisher scan --redact --git-history=none --exclude .git --exclude megalinter-reports .]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to kingfisher through --exclude (disable with REPOSITORY_KINGFISHER_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[32m✅ Linted [REPOSITORY] files with [osv-scanner] successfully - (1.77s)[0m
+- Using [osv-scanner v2.3.8] https://megalinter.io/10.2.0/descriptors/repository_osv_scanner
+- MegaLinter key: [REPOSITORY_OSV_SCANNER]
+- Rules config: identified by [osv-scanner]
+- CWD: [/tmp/lint]
+- Command: [osv-scanner scan source --experimental-exclude .git --experimental-exclude megalinter-reports --recursive .]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to osv-scanner through --experimental-exclude (disable with REPOSITORY_OSV_SCANNER_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[32m✅ Linted [REPOSITORY] files with [secretlint] successfully - (2.91s)[0m
+- Using [secretlint v13.0.7] https://megalinter.io/10.2.0/descriptors/repository_secretlint
+- MegaLinter key: [REPOSITORY_SECRETLINT]
+- Rules config: [.secretlintrc.json]
+- CWD: [/tmp/lint]
+- Command: [secretlint --secretlintrc /action/lib/.automation/.secretlintrc.json --no-gitignore **/* --secretlintignore megalinter-reports/secretlint-ignore-paths.txt]
+[Excluded directories] Generated /tmp/lint/megalinter-reports/secretlint-ignore-paths.txt to forward EXCLUDED_DIRECTORIES to secretlint (disable with REPOSITORY_SECRETLINT_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[32m✅ Linted [REPOSITORY] files with [syft] successfully - (3.28s)[0m
+- Using [syft v1.55.0] https://megalinter.io/10.2.0/descriptors/repository_syft
+- MegaLinter key: [REPOSITORY_SYFT]
+- Rules config: identified by [syft]
+- CWD: [/tmp/lint]
+- Command: [syft scan --exclude **/.git --exclude **/megalinter-reports dir:.]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to syft through --exclude (disable with REPOSITORY_SYFT_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[31m❌ Linted [REPOSITORY] files with [trivy]: Found 1 error(s) and 0 warning(s) - (28.32s)[0m
+- Using [trivy v0.76.1] https://megalinter.io/10.2.0/descriptors/repository_trivy
+- MegaLinter key: [REPOSITORY_TRIVY]
+- Rules config: identified by [trivy]
+- CWD: [/tmp/lint]
+- Command: [trivy fs --scanners vuln,misconfig --exit-code 1 --skip-dirs **/.git --skip-dirs **/megalinter-reports .]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to trivy through --skip-dirs (disable with REPOSITORY_TRIVY_FORWARD_EXCLUDED_DIRECTORIES: false)
+--Error detail:
+2026-12-02T10:10:36Z	INFO	[vulndb] Need to update DB
+2026-12-02T10:10:36Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-12-02T10:10:36Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+1.25 MiB / 140.70 MiB [>_____________________________________________________________] 0.89% ? p/s ?3.93 MiB / 140.70 MiB [->____________________________________________________________] 2.80% ? p/s ?6.01 MiB / 140.70 MiB [-->___________________________________________________________] 4.27% ? p/s ?8.22 MiB / 140.70 MiB [-->_____________________________________________] 5.84% 11.64 MiB p/s ETA 11s10.40 MiB / 140.70 MiB [--->___________________________________________] 7.39% 11.64 MiB p/s ETA 11s12.43 MiB / 140.70 MiB [---->__________________________________________] 8.83% 11.64 MiB p/s ETA 11s14.41 MiB / 140.70 MiB [---->_________________________________________] 10.24% 11.55 MiB p/s ETA 10s16.25 MiB / 140.70 MiB [----->________________________________________] 11.55% 11.55 MiB p/s ETA 10s18.08 MiB / 140.70 MiB [----->________________________________________] 12.85% 11.55 MiB p/s ETA 10s20.03 MiB / 140.70 MiB [------>_______________________________________] 14.24% 11.41 MiB p/s ETA 10s21.95 MiB / 140.70 MiB [------->______________________________________] 15.60% 11.41 MiB p/s ETA 10s24.12 MiB / 140.70 MiB [------->______________________________________] 17.14% 11.41 MiB p/s ETA 10s26.49 MiB / 140.70 MiB [-------->_____________________________________] 18.82% 11.37 MiB p/s ETA 10s28.64 MiB / 140.70 MiB [--------->_____________________________________] 20.36% 11.37 MiB p/s ETA 9s30.87 MiB / 140.70 MiB [---------->____________________________________] 21.94% 11.37 MiB p/s ETA 9s33.01 MiB / 140.70 MiB [----------->___________________________________] 23.46% 11.34 MiB p/s ETA 9s35.28 MiB / 140.70 MiB [----------->___________________________________] 25.07% 11.34 MiB p/s ETA 9s37.44 MiB / 140.70 MiB [------------>__________________________________] 26.61% 11.34 MiB p/s ETA 9s39.60 MiB / 140.70 MiB [------------->_________________________________] 28.15% 11.31 MiB p/s ETA 8s41.55 MiB / 140.70 MiB [------------->_________________________________] 29.53% 11.31 MiB p/s ETA 8s43.74 MiB / 140.70 MiB [-------------->________________________________] 31.09% 11.31 MiB p/s ETA 8s46.03 MiB / 140.70 MiB [--------------->_______________________________] 32.72% 11.28 MiB p/s ETA 8s48.38 MiB / 140.70 MiB [---------------->______________________________] 34.39% 11.28 MiB p/s ETA 8s50.69 MiB / 140.70 MiB [---------------->______________________________] 36.03% 11.28 MiB p/s ETA 7s52.77 MiB / 140.70 MiB [----------------->_____________________________] 37.51% 11.27 MiB p/s ETA 7s54.03 MiB / 140.70 MiB [------------------>____________________________] 38.40% 11.27 MiB p/s ETA 7s55.43 MiB / 140.70 MiB [------------------>____________________________] 39.39% 11.27 MiB p/s ETA 7s57.57 MiB / 140.70 MiB [------------------->___________________________] 40.92% 11.06 MiB p/s ETA 7s59.79 MiB / 140.70 MiB [------------------->___________________________] 42.50% 11.06 MiB p/s ETA 7s62.01 MiB / 140.70 MiB [-------------------->__________________________] 44.08% 11.06 MiB p/s ETA 7s64.46 MiB / 140.70 MiB [--------------------->_________________________] 45.82% 11.09 MiB p/s ETA 6s66.65 MiB / 140.70 MiB [---------------------->________________________] 47.38% 11.09 MiB p/s ETA 6s68.85 MiB / 140.70 MiB [---------------------->________________________] 48.94% 11.09 MiB p/s ETA 6s70.91 MiB / 140.70 MiB [----------------------->_______________________] 50.40% 11.07 MiB p/s ETA 6s73.23 MiB / 140.70 MiB [------------------------>______________________] 52.05% 11.07 MiB p/s ETA 6s75.63 MiB / 140.70 MiB [------------------------->_____________________] 53.75% 11.07 MiB p/s ETA 5s78.14 MiB / 140.70 MiB [-------------------------->____________________] 55.54% 11.13 MiB p/s ETA 5s80.68 MiB / 140.70 MiB [-------------------------->____________________] 57.35% 11.13 MiB p/s ETA 5s83.47 MiB / 140.70 MiB [--------------------------->___________________] 59.33% 11.13 MiB p/s ETA 5s85.92 MiB / 140.70 MiB [---------------------------->__________________] 61.07% 11.25 MiB p/s ETA 4s88.01 MiB / 140.70 MiB [----------------------------->_________________] 62.56% 11.25 MiB p/s ETA 4s90.27 MiB / 140.70 MiB [------------------------------>________________] 64.16% 11.25 MiB p/s ETA 4s92.70 MiB / 140.70 MiB [------------------------------>________________] 65.89% 11.25 MiB p/s ETA 4s95.07 MiB / 140.70 MiB [------------------------------->_______________] 67.57% 11.25 MiB p/s ETA 4s97.32 MiB / 140.70 MiB [-------------------------------->______________] 69.17% 11.25 MiB p/s ETA 3s99.73 MiB / 140.70 MiB [--------------------------------->_____________] 70.88% 11.28 MiB p/s ETA 3s102.11 MiB / 140.70 MiB [--------------------------------->____________] 72.57% 11.28 MiB p/s ETA 3s104.50 MiB / 140.70 MiB [---------------------------------->___________] 74.27% 11.28 MiB p/s ETA 3s106.72 MiB / 140.70 MiB [---------------------------------->___________] 75.85% 11.31 MiB p/s ETA 3s108.89 MiB / 140.70 MiB [----------------------------------->__________] 77.39% 11.31 MiB p/s ETA 2s111.51 MiB / 140.70 MiB [------------------------------------>_________] 79.26% 11.31 MiB p/s ETA 2s113.61 MiB / 140.70 MiB [------------------------------------->________] 80.75% 11.32 MiB p/s ETA 2s114.76 MiB / 140.70 MiB [------------------------------------->________] 81.57% 11.32 MiB p/s ETA 2s117.00 MiB / 140.70 MiB [-------------------------------------->_______] 83.16% 11.32 MiB p/s ETA 2s119.39 MiB / 140.70 MiB [--------------------------------------->______] 84.86% 11.21 MiB p/s ETA 1s121.66 MiB / 140.70 MiB [--------------------------------------->______] 86.47% 11.21 MiB p/s ETA 1s123.44 MiB / 140.70 MiB [---------------------------------------->_____] 87.74% 11.21 MiB p/s ETA 1s126.18 MiB / 140.70 MiB [----------------------------------------->____] 89.68% 11.21 MiB p/s ETA 1s128.36 MiB / 140.70 MiB [----------------------------------------->____] 91.23% 11.21 MiB p/s ETA 1s130.54 MiB / 140.70 MiB [------------------------------------------>___] 92.78% 11.21 MiB p/s ETA 0s132.54 MiB / 140.70 MiB [------------------------------------------->__] 94.21% 11.18 MiB p/s ETA 0s134.47 MiB / 140.70 MiB [------------------------------------------->__] 95.58% 11.18 MiB p/s ETA 0s136.56 MiB / 140.70 MiB [-------------------------------------------->_] 97.06% 11.18 MiB p/s ETA 0s138.50 MiB / 140.70 MiB [--------------------------------------------->] 98.44% 11.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------->] 100.00% 11.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------->] 100.00% 11.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------->] 100.00% 10.62 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------->] 100.00% 10.62 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------->] 100.00% 10.62 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.93 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.93 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.93 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.29 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.29 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 9.29 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.69 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.69 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.69 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.13 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.13 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 8.13 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.61 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.61 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.61 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.12 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.12 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 7.12 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.66 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.66 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.66 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.23 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.23 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 6.23 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.82 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.82 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.82 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.45 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.45 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.45 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 5.10 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.77 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.77 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.77 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.46 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.46 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.46 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.17 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.17 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 4.17 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 3.90 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 3.90 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 3.90 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 3.65 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [--------------------------------------------->] 100.00% 3.65 MiB p/s ETA 0s140.70 MiB / 140.70 MiB [-------------------------------------------------] 100.00% 6.08 MiB p/s 23s2026-12-02T10:11:01Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-12-02T10:11:01Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-02T10:11:01Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-02T10:11:01Z	INFO	[checks-client] Need to update the checks bundle
+2026-12-02T10:11:01Z	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [------------------------------------------------------] 100.00% ? p/s 200ms2026-12-02T10:11:03Z	INFO	Number of language-specific files	num=0
+2026-12-02T10:11:03Z	INFO	Detected config files	num=1
+
+Report Summary
+
+┌────────────┬────────────┬─────────────────┬───────────────────┐
+│   Target   │    Type    │ Vulnerabilities │ Misconfigurations │
+├────────────┼────────────┼─────────────────┼───────────────────┤
+│ Dockerfile │ dockerfile │        -        │         2         │
+└────────────┴────────────┴─────────────────┴───────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+Dockerfile (dockerfile)
+=======================
+Tests: 27 (SUCCESSES: 25, FAILURES: 2)
+Failures: 2 (UNKNOWN: 0, LOW: 1, MEDIUM: 0, HIGH: 1, CRITICAL: 0)
+
+DS-0002 (HIGH): Specify at least 1 USER command in Dockerfile with non-root user as argument
+════════════════════════════════════════
+Running containers with 'root' user can lead to a container escape situation. It is a best practice to run containers as non-root users, which can be done by adding a 'USER' statement to the Dockerfile.
+
+See https://avd.aquasec.com/misconfig/ds-0002
+────────────────────────────────────────
+
+
+DS-0026 (LOW): Add HEALTHCHECK instruction in your Dockerfile
+════════════════════════════════════════
+You should add HEALTHCHECK instruction in your docker container images to perform the health check on running containers.
+
+See https://avd.aquasec.com/misconfig/ds-0026
+────────────────────────────────────────
+
+
+
+📣 [34mNotices:[0m
+  - Version 0.77.0 of Trivy is now available, current version is 0.76.1
+
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+
+
+
+[32m✅ Linted [REPOSITORY] files with [trivy-sbom] successfully - (1.73s)[0m
+- Using [trivy-sbom v0.76.1] https://megalinter.io/10.2.0/descriptors/repository_trivy_sbom
+- MegaLinter key: [REPOSITORY_TRIVY_SBOM]
+- Rules config: identified by [trivy-sbom]
+- CWD: [/tmp/lint]
+- Command: [trivy fs --format cyclonedx --skip-dirs **/.git --skip-dirs **/megalinter-reports .]
+[Excluded directories] Forwarded EXCLUDED_DIRECTORIES to trivy-sbom through --skip-dirs (disable with REPOSITORY_TRIVY_SBOM_FORWARD_EXCLUDED_DIRECTORIES: false)
+
+[32m✅ Linted [REPOSITORY] files with [trufflehog] successfully - (4.49s)[0m
+- Using [trufflehog v3.99.7] https://megalinter.io/10.2.0/descriptors/repository_trufflehog
+- MegaLinter key: [REPOSITORY_TRUFFLEHOG]
+- Rules config: identified by [trufflehog]
+- CWD: [/tmp/lint]
+- Command: [trufflehog --fail --only-verified --no-update filesystem . --exclude-paths=/tmp/lint/megalinter-reports/trufflehog-exclude-paths.txt]
+
+[31m❌ Linted [SPELL] files with [cspell]: Found 60 error(s) and 0 warning(s) - (8.72s)[0m
+- Using [cspell v10.4.0] https://megalinter.io/10.2.0/descriptors/spell_cspell
+- MegaLinter key: [SPELL_CSPELL]
+- Rules config: identified by [cspell]
+- Number of files analyzed: [17]
+- CWD: [/tmp/lint]
+- Command: [cspell --show-context --show-suggestions --no-must-find-files Dockerfile README.md api/API.php api/database.php cgi-bin/status_check cgi-bin/status_check.cpp docker-compose.yml reports/opengrep.txt web-app/book.html web-app/css/book.css web-app/css/s...(truncated)]
+--Error detail:
+7e77781a-c167-4d09-837c-f440b0917937-megalinter_file_names_cspell.txt:8:9       - Unknown word (opengrep)   -- reports opengrep
+	 Suggestions: [opener, openers, opened, opengl, openmp]
+7e77781a-c167-4d09-837c-f440b0917937-megalinter_file_names_cspell.txt:15:16     - Unknown word (autocomp)   -- web app vendor autocomp
+	 Suggestions: [autoconf, autonomy, autosome, autotomy, autocode]
+api/API.php:38:144    - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+docker-compose.yml:3:3       - Unknown word (localnetwork) -- localnetwork:
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+docker-compose.yml:11:24     - Unknown word (flybook)      -- - MYSQL_DATABASE=flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+docker-compose.yml:19:9      - Unknown word (localnetwork) -- - localnetwork
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+docker-compose.yml:26:17     - Unknown word (flybook)      -- - DB_NAME=flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+docker-compose.yml:30:9      - Unknown word (localnetwork) -- - localnetwork
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+Dockerfile:3:26      - Unknown word (flybook)    -- mkdir /var/www/html/flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+Dockerfile:11:7      - Unknown word (enmod)      -- RUN a2enmod rewrite
+	 Suggestions: [elmo, emos, enid, enol, enos]
+Dockerfile:12:7      - Unknown word (enmod)      -- RUN a2enmod cgi
+	 Suggestions: [elmo, emos, enid, enol, enos]
+README.md:1:3       - Unknown word (flybook)    -- # flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+README.md:7:47      - Unknown word (flybook)    -- Docker container, in the flybook project, you need to
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+reports/opengrep.txt:13:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:24:29     - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+reports/opengrep.txt:31:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:36:29     - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+reports/opengrep.txt:49:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:69:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:86:52     - Unknown word (setuid)     -- privilege escalation via setuid or setgid binaries.
+	 Suggestions: [stud, suid, setup, squid, staid]
+reports/opengrep.txt:86:62     - Unknown word (setgid)     -- escalation via setuid or setgid binaries. Add 'no-new
+	 Suggestions: [staid, sergio, Sergio, cegid, Cegid]
+reports/opengrep.txt:94:54     - Unknown word (tmpfs)      -- temporarily consider using a tmpfs. Add 'read_only: true
+	 Suggestions: [taps, tips, tm's, tmus, tops]
+reports/opengrep.txt:102:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+reports/opengrep.txt:114:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+reports/opengrep.txt:126:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+web-app/book.html:42:102    - Unknown word (charactes)  -- placeholder="Type min 2 charactes">
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:54:98     - Unknown word (charactes)  -- placeholder="Type min 2 charactes">
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:83:119    - Unknown word (charactes)  -- placeholder="Type min 2 charactes">-->
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:210:13    - Unknown word (airpot)     -- var airpotFromString = $('#input
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:211:13    - Unknown word (airpot)     -- var airpotToString = $('#input
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:213:13    - Unknown word (aiport)     -- var aiportFromId = airpotFromString
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:213:28    - Unknown word (airpot)     -- var aiportFromId = airpotFromString.split(','
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:214:13    - Unknown word (aiport)     -- var aiportToId = airpotToString
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:214:26    - Unknown word (airpot)     -- var aiportToId = airpotToString.split(',')[
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:216:24    - Unknown word (airpot)     -- var fromCode = airpotFromString.split(','
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:225:24    - Unknown word (aiport)     -- '&from=' + aiportFromId +
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:226:22    - Unknown word (aiport)     -- '&to=' + aiportToId,
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:249:47    - Unknown word (arriv)      -- flights[i].date_time_arriv + '</td>' +
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+web-app/service.html:73:32     - Unknown word (mysqld)     -- url: URL_STATUS + 'mysqld',
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+web-app/vendor/autocomp.js:82:28     - Unknown word (elmnt)      -- function closeAllLists(elmnt) {
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/autocomp.js:87:17     - Unknown word (elmnt)      -- if (elmnt != x[i] && elmnt !=
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/autocomp.js:87:34     - Unknown word (elmnt)      -- if (elmnt != x[i] && elmnt != inp) {
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/typeahead.bundle.min.js:7:1383    - Unknown word (templatify) -- function(){return a++}},templatify:function(b){function
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:2332    - Unknown word (nonword)    -- d[c])))}),e}}}return{nonword:c,whitespace:a,obj:
+	 Suggestions: [nonfood, notwork, onward, nanoid, nonary]
+web-app/vendor/typeahead.bundle.min.js:7:2360    - Unknown word (nonword)    -- c,whitespace:a,obj:{nonword:d(c),whitespace:d(a
+	 Suggestions: [nonfood, notwork, onward, nanoid, nonary]
+web-app/vendor/typeahead.bundle.min.js:7:14207   - Unknown word (templatify) -- function(){return a++}},templatify:function(b){function
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:16215   - Unknown word (cursorchange) -- e={render:"rendered",cursorchange:"cursorchanged",select
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:7:16229   - Unknown word (cursorchanged) -- rendered",cursorchange:"cursorchanged",select:"selected",autocomple
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:7:23446   - Unknown word (templatify)    -- notFound:c.notFound&&b.templatify(c.notFound),pending
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:23490   - Unknown word (templatify)    -- pending:c.pending&&b.templatify(c.pending),header:c
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:23531   - Unknown word (templatify)    -- ,header:c.header&&b.templatify(c.header),footer:c.footer
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:27277   - Unknown word (Selectables)   -- this.datasets,a)},_getSelectables:function(){return this
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28445   - Unknown word (Selectables)   -- ActiveSelectable(),b=this._getSelectables(),d=c?b.index(c):-1
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28784   - Unknown word (Selectables)   -- function(){var a=this._getSelectables().filter(this.selectors
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28903   - Unknown word (Selectables)   -- function(){var a=this._getSelectables().first();return a.length
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:8:469     - Unknown word (asyncrequest)  -- this.eventBus.trigger("asyncrequest",c,b)},_onAsyncCanceled
+	 Suggestions: [sync-request]
+web-app/vendor/typeahead.bundle.min.js:8:545     - Unknown word (asynccancel)   -- this.eventBus.trigger("asynccancel",c,b)},_onAsyncReceived
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:620     - Unknown word (asyncreceive)  -- this.eventBus.trigger("asyncreceive",c,b)},_onFocused:function
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:3824    - Unknown word (cursorchange)  -- this.eventBus.before("cursorchange",e)?!1:(this.menu.setCursor
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:3975    - Unknown word (cursorchange)  -- this.eventBus.trigger("cursorchange",e),!0)},destroy:function
+	 Suggestions: []
+CSpell: Files checked: 16, skipped: 1, Issues found: 60 in 10 files.
+
+
+[31m❌ Linted [SPELL] files with [lychee]: Found 4 error(s) and 0 warning(s) - (2.52s)[0m
+- Using [lychee v0.24.2] https://megalinter.io/10.2.0/descriptors/spell_lychee
+- MegaLinter key: [SPELL_LYCHEE]
+- Rules config: identified by [lychee]
+- Number of files analyzed: [6]
+- CWD: [/tmp/lint]
+- Command: [lychee --format detailed --no-progress README.md docker-compose.yml reports/opengrep.txt web-app/book.html web-app/index.html web-app/service.html]
+--Error detail:
+📝 Summary
+---------------------
+🔍 Total...........26
+🔗 Unique..........11
+✅ Successful......22
+⏳ Timeouts.........0
+🔀 Redirected.......0
+👻 Excluded.........0
+❓ Unknown..........0
+🚫 Errors...........4
+⛔ Unsupported......4
+
+Errors in README.md
+[ERROR] http://localhost:8000/ (at 16:3) | Connection refused - server may be down or port blocked
+[ERROR] http://localhost:8000/book.html (at 18:3) | Connection refused - server may be down or port blocked
+[ERROR] http://localhost:8000/service.html (at 20:3) | Connection refused - server may be down or port blocked
+
+Errors in web-app/book.html
+[ERROR] error: (at 40:50) | Cannot resolve root-relative link '/action_page.php': To resolve root-relative links in local files, provide a root dir
+
+
+
+[33m⚠️ Linted [YAML] files with [prettier]: Found 1 non blocking error(s) and 2 non blocking warning(s) - (0.51s)[0m
+- Using [prettier v3.9.10] https://megalinter.io/10.2.0/descriptors/yaml_prettier
+- MegaLinter key: [YAML_PRETTIER]
+- Rules config: identified by [prettier]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [prettier --check docker-compose.yml]
+--Error detail:
+Checking formatting...
+[[33mwarn[39m] docker-compose.yml
+[[33mwarn[39m] Code style issues found in the above file. Run Prettier with --write to fix.
+
+
+[32m✅ Linted [YAML] files with [v8r] successfully - (5.21s)[0m
+- Using [v8r v6.1.0] https://megalinter.io/10.2.0/descriptors/yaml_v8r
+- MegaLinter key: [YAML_V8R]
+- Rules config: identified by [v8r]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [v8r --ignore-errors docker-compose.yml]
+
+[31m❌ Linted [YAML] files with [yamllint]: Found 2 error(s) and 0 warning(s) - (1.12s)[0m
+- Using [yamllint v1.38.0] https://megalinter.io/10.2.0/descriptors/yaml_yamllint
+- MegaLinter key: [YAML_YAMLLINT]
+- Rules config: [.yamllint.yml]
+- Number of files analyzed: [1]
+- CWD: [/tmp/lint]
+- Command: [yamllint --format standard -c /action/lib/.automation/.yamllint.yml docker-compose.yml]
+--Error detail:
+docker-compose.yml
+  1:1       warning  missing document start "---"  (document-start)
+  22:17     error    trailing spaces  (trailing-spaces)
+
+
+
+
++----SUMMARY---+--------------------------+---------------+-------+-------+--------+------------+----------+--------------+
+| Descriptor   | Linter                   | Mode          | Files | Fixed | Errors | Max errors | Warnings | Elapsed time |
++--------------+--------------------------+---------------+-------+-------+--------+------------+----------+--------------+
+| ❌ COPYPASTE  | jscpd                    | project       |   n/a |       |      6 |            |        0 | 1.56s        |
+| ❌ CPP        | clang-format             | list_of_files |     1 |       |     16 |            |        0 | 1.45s        |
+| ✅ CPP        | cppcheck                 | list_of_files |     1 |       |      0 |            |        0 | 0.65s        |
+| ❌ CPP        | cpplint                  | list_of_files |     1 |       |     21 |            |        0 | 1.16s        |
+| ❌ CSS        | stylelint                | list_of_files |     2 |       |     38 |            |        0 | 3.85s        |
+| ❌ DOCKERFILE | hadolint                 | list_of_files |     1 |       |      1 |            |        0 | 0.46s        |
+| ❌ HTML       | djlint                   | list_of_files |     3 |       |     17 |            |        0 | 3.45s        |
+| ❌ HTML       | htmlhint                 | list_of_files |     3 |       |      6 |            |        0 | 1.03s        |
+| ❌ JAVASCRIPT | standard                 | list_of_files |     3 |       |      1 |            |        0 | 5.1s         |
+| ⚠️ MARKDOWN  | markdownlint             | list_of_files |     1 |       |      6 |            |        0 | 1.32s        |
+| ✅ MARKDOWN   | markdown-table-formatter | list_of_files |     1 |       |      0 |            |        0 | 0.69s        |
+| ❌ PHP        | phpcs                    | list_of_files |     2 |       |    199 |            |      199 | 0.99s        |
+| ❌ PHP        | php-cs-fixer             | project       |   n/a |       |      1 |            |        0 | 1.53s        |
+| ✅ PHP        | phplint                  | list_of_files |     2 |       |      0 |            |        0 | 0.69s        |
+| ❌ PHP        | phpstan                  | list_of_files |     2 |       |      1 |            |        0 | 6.59s        |
+| ❌ PHP        | psalm                    | list_of_files |     2 |       |     30 |            |        0 | 6.4s         |
+| ✅ REPOSITORY | betterleaks              | project       |   n/a |       |      0 |            |        0 | 1.23s        |
+| ❌ REPOSITORY | checkov                  | project       |   n/a |       |      1 |            |        0 | 26.02s       |
+| ❌ REPOSITORY | devskim                  | project       |   n/a |       |      9 |            |        1 | 3.83s        |
+| ✅ REPOSITORY | dustilock                | project       |   n/a |       |      0 |            |        0 | 0.07s        |
+| ✅ REPOSITORY | git_diff                 | project       |   n/a |       |      0 |            |        0 | 0.1s         |
+| ✅ REPOSITORY | grype                    | project       |   n/a |       |      0 |            |        0 | 134.13s      |
+| ✅ REPOSITORY | kingfisher               | project       |   n/a |       |      0 |            |        0 | 9.33s        |
+| ✅ REPOSITORY | osv-scanner              | project       |   n/a |       |      0 |            |        0 | 1.77s        |
+| ✅ REPOSITORY | secretlint               | project       |   n/a |       |      0 |            |        0 | 2.91s        |
+| ✅ REPOSITORY | syft                     | project       |   n/a |       |      0 |            |        0 | 3.28s        |
+| ❌ REPOSITORY | trivy                    | project       |   n/a |       |      1 |            |        0 | 28.32s       |
+| ✅ REPOSITORY | trivy-sbom               | project       |   n/a |       |      0 |            |        0 | 1.73s        |
+| ✅ REPOSITORY | trufflehog               | project       |   n/a |       |      0 |            |        0 | 4.49s        |
+| ❌ SPELL      | cspell                   | list_of_files |    17 |       |     60 |            |        0 | 8.72s        |
+| ❌ SPELL      | lychee                   | list_of_files |     6 |       |      4 |            |        0 | 2.52s        |
+| ⚠️ YAML      | prettier                 | list_of_files |     1 |       |      1 |            |        2 | 0.51s        |
+| ✅ YAML       | v8r                      | list_of_files |     1 |       |      0 |            |        0 | 5.21s        |
+| ❌ YAML       | yamllint                 | list_of_files |     1 |       |      2 |            |        0 | 1.12s        |
++--------------+--------------------------+---------------+-------+-------+--------+------------+----------+--------------+
+
+[34mYour project could benefit from a custom flavor, which would allow you to run only the linters you need, and thus improve runtime performances. (Skip this info by defining `FLAVOR_SUGGESTIONS: false`)
+[0m- Documentation: https://megalinter.io/10.2.0/custom-flavors/
+- Command: `npx mega-linter-runner@10.2.0 --custom-flavor-setup --custom-flavor-linters COPYPASTE_JSCPD,CPP_CPPCHECK,CPP_CPPLINT,CPP_CLANG_FORMAT,CSS_STYLELINT,DOCKERFILE_HADOLINT,HTML_DJLINT,HTML_HTMLHINT,JAVASCRIPT_STANDARD,MARKDOWN_MARKDOWNLINT,MARKDOWN_MARKDOWN_TABLE_FORMATTER,PHP_PHPCS,PHP_PHPSTAN,PHP_PSALM,PHP_PHPLINT,PHP_PHPCSFIXER,REPOSITORY_CHECKOV,REPOSITORY_DEVSKIM,REPOSITORY_DUSTILOCK,REPOSITORY_GIT_DIFF,REPOSITORY_BETTERLEAKS,REPOSITORY_GRYPE,REPOSITORY_OSV_SCANNER,REPOSITORY_SECRETLINT,REPOSITORY_SYFT,REPOSITORY_TRIVY,REPOSITORY_TRIVY_SBOM,REPOSITORY_TRUFFLEHOG,REPOSITORY_KINGFISHER,SPELL_CSPELL,SPELL_LYCHEE,YAML_PRETTIER,YAML_YAMLLINT,YAML_V8R`
+
+[Updated Sources Reporter] No source file has been formatted or fixed
+[31m❌ Error(s) have been found during linting[0m
+To disable linters or customize their checks, you can use a .mega-linter.yml file at the root of your repository
+More info at https://megalinter.io/10.2.0/configuration/

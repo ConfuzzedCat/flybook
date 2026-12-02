@@ -1,0 +1,16 @@
+{
+    "recommendations": [
+        "exiasr.hadolint",
+        "ikappas.phpcs",
+        "getpsalm.psalm-vscode-plugin",
+        "streetsidesoftware.code-spell-checker",
+        "stylelint.vscode-stylelint",
+        "xaver.clang-format",
+        "standard.vscode-standard",
+        "HTMLHint.vscode-htmlhint",
+        "monosans.djlint",
+        "AquaSecurityOfficial.trivy-vulnerability-scanner",
+        "MS-CST-E.vscode-devskim",
+        "esbenp.prettier-vscode"
+    ]
+}

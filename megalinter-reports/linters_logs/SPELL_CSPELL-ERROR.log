@@ -1,0 +1,174 @@
+Results of cspell linter (version 10.4.0)
+See documentation on https://megalinter.io/10.2.0/descriptors/spell_cspell/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+7e77781a-c167-4d09-837c-f440b0917937-megalinter_file_names_cspell.txt:8:9       - Unknown word (opengrep)   -- reports opengrep
+	 Suggestions: [opener, openers, opened, opengl, openmp]
+7e77781a-c167-4d09-837c-f440b0917937-megalinter_file_names_cspell.txt:15:16     - Unknown word (autocomp)   -- web app vendor autocomp
+	 Suggestions: [autoconf, autonomy, autosome, autotomy, autocode]
+api/API.php:38:144    - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+docker-compose.yml:3:3       - Unknown word (localnetwork) -- localnetwork:
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+docker-compose.yml:11:24     - Unknown word (flybook)      -- - MYSQL_DATABASE=flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+docker-compose.yml:19:9      - Unknown word (localnetwork) -- - localnetwork
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+docker-compose.yml:26:17     - Unknown word (flybook)      -- - DB_NAME=flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+docker-compose.yml:30:9      - Unknown word (localnetwork) -- - localnetwork
+	 Suggestions: [loadnetwork, loadNetwork, Loadnetwork, LoadNetwork]
+Dockerfile:3:26      - Unknown word (flybook)    -- mkdir /var/www/html/flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+Dockerfile:11:7      - Unknown word (enmod)      -- RUN a2enmod rewrite
+	 Suggestions: [elmo, emos, enid, enol, enos]
+Dockerfile:12:7      - Unknown word (enmod)      -- RUN a2enmod cgi
+	 Suggestions: [elmo, emos, enid, enol, enos]
+README.md:1:3       - Unknown word (flybook)    -- # flybook
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+README.md:7:47      - Unknown word (flybook)    -- Docker container, in the flybook project, you need to
+	 Suggestions: [flyback, flyblow, flyboat, flock, flood]
+reports/opengrep.txt:13:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:24:29     - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+reports/opengrep.txt:31:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:36:29     - Unknown word (arriv)      -- substring(date_time_arriv,1,10)="'.$_GET['date
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+reports/opengrep.txt:49:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:69:63     - Unknown word (mysqli)     -- prepared statements (`$mysqli->prepare("INSERT INTO
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+reports/opengrep.txt:86:52     - Unknown word (setuid)     -- privilege escalation via setuid or setgid binaries.
+	 Suggestions: [stud, suid, setup, squid, staid]
+reports/opengrep.txt:86:62     - Unknown word (setgid)     -- escalation via setuid or setgid binaries. Add 'no-new
+	 Suggestions: [staid, sergio, Sergio, cegid, Cegid]
+reports/opengrep.txt:94:54     - Unknown word (tmpfs)      -- temporarily consider using a tmpfs. Add 'read_only: true
+	 Suggestions: [taps, tips, tm's, tmus, tops]
+reports/opengrep.txt:102:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+reports/opengrep.txt:114:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+reports/opengrep.txt:126:38    - Unknown word (subresource) -- missing an 'integrity' subresource integrity attribute
+	 Suggestions: [subsource, storesource, squaresource, subSource, Subsource]
+web-app/book.html:42:102    - Unknown word (charactes)  -- placeholder="Type min 2 charactes">
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:54:98     - Unknown word (charactes)  -- placeholder="Type min 2 charactes">
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:83:119    - Unknown word (charactes)  -- placeholder="Type min 2 charactes">-->
+	 Suggestions: [characters*, character, charades, charactery, character's]
+web-app/book.html:210:13    - Unknown word (airpot)     -- var airpotFromString = $('#input
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:211:13    - Unknown word (airpot)     -- var airpotToString = $('#input
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:213:13    - Unknown word (aiport)     -- var aiportFromId = airpotFromString
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:213:28    - Unknown word (airpot)     -- var aiportFromId = airpotFromString.split(','
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:214:13    - Unknown word (aiport)     -- var aiportToId = airpotToString
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:214:26    - Unknown word (airpot)     -- var aiportToId = airpotToString.split(',')[
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:216:24    - Unknown word (airpot)     -- var fromCode = airpotFromString.split(','
+	 Suggestions: [airport, airt, argot, airest, airboat]
+web-app/book.html:225:24    - Unknown word (aiport)     -- '&from=' + aiportFromId +
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:226:22    - Unknown word (aiport)     -- '&to=' + aiportToId,
+	 Suggestions: [airport*, aport, airt, abort, amort]
+web-app/book.html:249:47    - Unknown word (arriv)      -- flights[i].date_time_arriv + '</td>' +
+	 Suggestions: [arris, arxiv, arXiv, arrive, argv]
+web-app/service.html:73:32     - Unknown word (mysqld)     -- url: URL_STATUS + 'mysqld',
+	 Suggestions: [mysql, MySQL, mssql, myself, mysql's]
+web-app/vendor/autocomp.js:82:28     - Unknown word (elmnt)      -- function closeAllLists(elmnt) {
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/autocomp.js:87:17     - Unknown word (elmnt)      -- if (elmnt != x[i] && elmnt !=
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/autocomp.js:87:34     - Unknown word (elmnt)      -- if (elmnt != x[i] && elmnt != inp) {
+	 Suggestions: [lent, leant, elan, elma, elmo]
+web-app/vendor/typeahead.bundle.min.js:7:1383    - Unknown word (templatify) -- function(){return a++}},templatify:function(b){function
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:2332    - Unknown word (nonword)    -- d[c])))}),e}}}return{nonword:c,whitespace:a,obj:
+	 Suggestions: [nonfood, notwork, onward, nanoid, nonary]
+web-app/vendor/typeahead.bundle.min.js:7:2360    - Unknown word (nonword)    -- c,whitespace:a,obj:{nonword:d(c),whitespace:d(a
+	 Suggestions: [nonfood, notwork, onward, nanoid, nonary]
+web-app/vendor/typeahead.bundle.min.js:7:14207   - Unknown word (templatify) -- function(){return a++}},templatify:function(b){function
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:16215   - Unknown word (cursorchange) -- e={render:"rendered",cursorchange:"cursorchanged",select
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:7:16229   - Unknown word (cursorchanged) -- rendered",cursorchange:"cursorchanged",select:"selected",autocomple
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:7:23446   - Unknown word (templatify)    -- notFound:c.notFound&&b.templatify(c.notFound),pending
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:23490   - Unknown word (templatify)    -- pending:c.pending&&b.templatify(c.pending),header:c
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:23531   - Unknown word (templatify)    -- ,header:c.header&&b.templatify(c.header),footer:c.footer
+	 Suggestions: [templating, template, templated, templates, template's]
+web-app/vendor/typeahead.bundle.min.js:7:27277   - Unknown word (Selectables)   -- this.datasets,a)},_getSelectables:function(){return this
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28445   - Unknown word (Selectables)   -- ActiveSelectable(),b=this._getSelectables(),d=c?b.index(c):-1
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28784   - Unknown word (Selectables)   -- function(){var a=this._getSelectables().filter(this.selectors
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:7:28903   - Unknown word (Selectables)   -- function(){var a=this._getSelectables().first();return a.length
+	 Suggestions: [Selectable, Selectall, Selectees]
+web-app/vendor/typeahead.bundle.min.js:8:469     - Unknown word (asyncrequest)  -- this.eventBus.trigger("asyncrequest",c,b)},_onAsyncCanceled
+	 Suggestions: [sync-request]
+web-app/vendor/typeahead.bundle.min.js:8:545     - Unknown word (asynccancel)   -- this.eventBus.trigger("asynccancel",c,b)},_onAsyncReceived
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:620     - Unknown word (asyncreceive)  -- this.eventBus.trigger("asyncreceive",c,b)},_onFocused:function
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:3824    - Unknown word (cursorchange)  -- this.eventBus.before("cursorchange",e)?!1:(this.menu.setCursor
+	 Suggestions: []
+web-app/vendor/typeahead.bundle.min.js:8:3975    - Unknown word (cursorchange)  -- this.eventBus.trigger("cursorchange",e),!0)},destroy:function
+	 Suggestions: []
+CSpell: Files checked: 16, skipped: 1, Issues found: 60 in 10 files.
+
+
+You can skip this misspellings by defining the following .cspell.json file at the root of your repository
+Of course, please correct real typos before :)
+
+{
+    "version": "0.2",
+    "language": "en",
+    "ignorePaths": [
+        "**/node_modules/**",
+        "**/vscode-extension/**",
+        "**/.git/**",
+        "**/.pnpm-lock.json",
+        ".vscode",
+        "package-lock.json",
+        "megalinter-reports"
+    ],
+    "words": [
+        "Selectables",
+        "aiport",
+        "airpot",
+        "arriv",
+        "asynccancel",
+        "asyncreceive",
+        "asyncrequest",
+        "autocomp",
+        "charactes",
+        "cursorchange",
+        "cursorchanged",
+        "elmnt",
+        "enmod",
+        "flybook",
+        "localnetwork",
+        "mysqld",
+        "mysqli",
+        "nonword",
+        "opengrep",
+        "setgid",
+        "setuid",
+        "subresource",
+        "templatify",
+        "tmpfs"
+    ]
+}
+
+
+You can also copy-paste megalinter-reports/.cspell.json at the root of your repository

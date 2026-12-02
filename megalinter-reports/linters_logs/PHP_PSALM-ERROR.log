@@ -1,0 +1,160 @@
+Results of psalm linter (version Psalm.6.20.1@)
+See documentation on https://megalinter.io/10.2.0/descriptors/php_psalm/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+
+Running on PHP 8.4.27, Psalm 6.20.1@376425b8e67b79773add388e16b4f6be5693dc87.
+
+JIT acceleration: OFF
+You can enable JIT acceleration (experimental) with --force-jit.
+
+Target PHP version: 8.4 (inferred from current PHP version).
+
+
+Scanning files...
+
+Analyzing files...
+
+EE
+
+ERROR: MissingReturnType - ]8;;file://api/API.php#L18\../../..api/API.php:18:10]8;;\ - Method Get does not have a return type, expecting void (see https://psalm.dev/050)
+function Get(){
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L23\../../..api/API.php:23:86]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.$_GET['search'].'%" or code like "%'.$_GET['search'].'%"');
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L23\../../..api/API.php:23:123]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM airports WHERE airport like "%'.$_GET['search'].'%" or code like "%'.$_GET['search'].'%"');
+
+
+ERROR: UndefinedClass - ]8;;file://api/API.php#L25\../../..api/API.php:25:43]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+            $results = $records->fetchAll(PDO::FETCH_ASSOC);
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L33\../../..api/API.php:33:30]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+                $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L38\../../..api/API.php:38:104]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L38\../../..api/API.php:38:159]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L38\../../..api/API.php:38:195]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L38\../../..api/API.php:38:228]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+            $records = $conn->prepare('SELECT * FROM flights WHERE substring(date_time_depart,1,10)="'.$_GET['date'].'" or substring(date_time_arriv,1,10)="'.$_GET['date'].'" and airport_from='.$_GET['from'].' and airport_to='.$_GET['to']);
+
+
+ERROR: UndefinedClass - ]8;;file://api/API.php#L40\../../..api/API.php:40:43]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+            $results = $records->fetchAll(PDO::FETCH_ASSOC);
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L48\../../..api/API.php:48:30]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+                $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: MissingReturnType - ]8;;file://api/API.php#L54\../../..api/API.php:54:10]8;;\ - Method Login does not have a return type, expecting void (see https://psalm.dev/050)
+function Login(){
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L57\../../..api/API.php:57:72]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.$_GET['email'].'" and password= "'.md5($_GET['pass']).'"');
+
+
+ERROR: PossiblyInvalidArgument - ]8;;file://api/API.php#L57\../../..api/API.php:57:111]8;;\ - Argument 1 of md5 expects string, but possibly different type non-empty-array<int|non-empty-string, array<int|non-empty-string, mixed>|string>|string provided (see https://psalm.dev/092)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE email="'.$_GET['email'].'" and password= "'.md5($_GET['pass']).'"');
+
+
+ERROR: UndefinedClass - ]8;;file://api/API.php#L59\../../..api/API.php:59:35]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+    $results = $records->fetchAll(PDO::FETCH_ASSOC);
+
+
+ERROR: InvalidScalarArgument - ]8;;file://api/API.php#L62\../../..api/API.php:62:20]8;;\ - Argument 1 of md5 expects string, but int provided (see https://psalm.dev/012)
+        $token=md5(rand());
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L63\../../..api/API.php:63:73]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "UPDATE passengers SET token='".$token."' where email='".$_GET['email']."'";
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L75\../../..api/API.php:75:22]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+        $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: MissingReturnType - ]8;;file://api/API.php#L80\../../..api/API.php:80:10]8;;\ - Method Book does not have a return type, expecting void (see https://psalm.dev/050)
+function Book(){
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L83\../../..api/API.php:83:70]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.($_GET['passenger']).'" and token="'.($_GET['token']).'"');
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L83\../../..api/API.php:83:107]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+    $records = $conn->prepare('SELECT * FROM passengers WHERE id="'.($_GET['passenger']).'" and token="'.($_GET['token']).'"');
+
+
+ERROR: UndefinedClass - ]8;;file://api/API.php#L85\../../..api/API.php:85:35]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+    $results = $records->fetchAll(PDO::FETCH_ASSOC);
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L88\../../..api/API.php:88:78]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "INSERT INTO bookings (passenger, flight,status) VALUES ('" . $_GET['passenger'] . "','" . $_GET['flight'] . "', 'OK')";
+
+
+ERROR: PossiblyInvalidOperand - ]8;;file://api/API.php#L88\../../..api/API.php:88:107]8;;\ - Cannot concatenate with a non-empty-array<int|string, array<int|string, mixed>|string>|string (see https://psalm.dev/163)
+        $sql = "INSERT INTO bookings (passenger, flight,status) VALUES ('" . $_GET['passenger'] . "','" . $_GET['flight'] . "', 'OK')";
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L93\../../..api/API.php:93:26]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+            $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L97\../../..api/API.php:97:26]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+            $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: PossiblyFalseOperand - ]8;;file://api/API.php#L103\../../..api/API.php:103:22]8;;\ - Cannot concatenate with a possibly false false|string (see https://psalm.dev/162)
+        $jsonObj="[".json_encode($obj)."]";
+
+
+ERROR: UndefinedClass - ]8;;file://api/database.php#L8\../../..api/database.php:8:14]8;;\ - Class, interface or enum named PDO does not exist (see https://psalm.dev/019)
+	$conn = new PDO("mysql:host=$server;dbname=$database;", $username, $password);
+
+
+ERROR: UndefinedClass - ]8;;file://api/database.php#L9\../../..api/database.php:9:9]8;;\ - Class, interface or enum named PDOException does not exist (see https://psalm.dev/019)
+} catch(PDOException $e){
+
+
+ERROR: UndefinedClass - ]8;;file://api/database.php#L10\../../..api/database.php:10:31]8;;\ - Class, interface or enum named PDOException does not exist (see https://psalm.dev/019)
+	die( "Connection failed: " . $e->getMessage());
+
+
+------------------------------
+30 errors found
+------------------------------
+37 other issues found.
+You can display them with --show-info=true
+------------------------------
+Psalm can automatically fix 3 of these issues.
+Run Psalm again with 
+--alter --issues=MissingReturnType --dry-run
+to see what it can fix.
+------------------------------
+
+Checks took 2.91 seconds and used 48.338MB of memory
+Psalm was able to infer types for 76.7296% of the codebase
+
+To whom it may concern: Psalm cannot detect unused issue handler suppressions when
+analyzing individual files and folders or running in diff mode. Run on the full
+project with diff mode off to enable unused issue handler detection.
+

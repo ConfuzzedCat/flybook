@@ -1,0 +1,30 @@
+Results of cpplint linter (version 2.0.2)
+See documentation on https://megalinter.io/10.2.0/descriptors/cpp_cpplint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+cgi-bin/status_check.cpp:0:  No copyright message found.  You should have a line: "Copyright [year] <Copyright Owner>"  [legal/copyright] [5]
+cgi-bin/status_check.cpp:2:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:3:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:4:  Found C system header after C++ system header. Should be: status_check.h, c system, c++ system, other.  [build/include_order] [4]
+cgi-bin/status_check.cpp:5:  Do not use namespace using-directives.  Use using-declarations instead.  [build/namespaces] [5]
+cgi-bin/status_check.cpp:7:  Extra space before ( in function call  [whitespace/parens] [4]
+cgi-bin/status_check.cpp:8:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:9:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:10:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:10:  Missing spaces around <<  [whitespace/operators] [3]
+cgi-bin/status_check.cpp:11:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:12:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:12:  Missing space after ,  [whitespace/comma] [3]
+cgi-bin/status_check.cpp:12:  Almost always, snprintf is better than strcat  [runtime/printf] [4]
+cgi-bin/status_check.cpp:13:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:13:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+cgi-bin/status_check.cpp:13:  Missing space after ,  [whitespace/comma] [3]
+cgi-bin/status_check.cpp:13:  Almost always, snprintf is better than strcat  [runtime/printf] [4]
+cgi-bin/status_check.cpp:14:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+cgi-bin/status_check.cpp:14:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
+cgi-bin/status_check.cpp:15:  Weird number of spaces at line-start.  Are you using a 2-space indent?  [whitespace/indent] [3]
+Done processing cgi-bin/status_check.cpp
+Total errors found: 21
+

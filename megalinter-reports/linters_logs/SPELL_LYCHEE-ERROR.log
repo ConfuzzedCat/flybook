@@ -1,0 +1,27 @@
+Results of lychee linter (version 0.24.2)
+See documentation on https://megalinter.io/10.2.0/descriptors/spell_lychee/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+📝 Summary
+---------------------
+🔍 Total...........26
+🔗 Unique..........11
+✅ Successful......22
+⏳ Timeouts.........0
+🔀 Redirected.......0
+👻 Excluded.........0
+❓ Unknown..........0
+🚫 Errors...........4
+⛔ Unsupported......4
+
+Errors in README.md
+[ERROR] http://localhost:8000/ (at 16:3) | Connection refused - server may be down or port blocked
+[ERROR] http://localhost:8000/book.html (at 18:3) | Connection refused - server may be down or port blocked
+[ERROR] http://localhost:8000/service.html (at 20:3) | Connection refused - server may be down or port blocked
+
+Errors in web-app/book.html
+[ERROR] error: (at 40:50) | Cannot resolve root-relative link '/action_page.php': To resolve root-relative links in local files, provide a root dir
+
+

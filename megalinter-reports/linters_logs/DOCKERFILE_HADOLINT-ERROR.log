@@ -1,0 +1,13 @@
+Results of hadolint linter (version 2.15.1)
+See documentation on https://megalinter.io/10.2.0/descriptors/dockerfile_hadolint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+Dockerfile:10 DL3059 info: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:11 DL3059 info: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:12 DL3059 info: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:13 DL3001 info: For some bash commands it makes no sense running them in a Docker container like `ssh`, `vim`, `shutdown`, `service`, `ps`, `free`, `top`, `kill`, `mount`, `ifconfig`
+Dockerfile:13 DL3059 info: Multiple consecutive `RUN` instructions. Consider consolidation.
+Dockerfile:14 DL3059 info: Multiple consecutive `RUN` instructions. Consider consolidation.
+

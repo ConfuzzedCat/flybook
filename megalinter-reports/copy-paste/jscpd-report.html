@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copy/Paste Detector Report</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f7fafc; color: #2d3748; }
+    a { color: #3182ce; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header { background: #fff; box-shadow: 0 1px 3px 0 rgba(0,0,0,.1), 0 1px 2px 0 rgba(0,0,0,.06); padding: 1rem 0; }
+    .header-inner { max-width: 80rem; margin: 0 auto; padding: 0 1rem; }
+    .header h1 { font-size: 1.875rem; font-weight: 600; color: #2d3748; margin: 0; }
+    .main { max-width: 80rem; margin: 2rem auto; padding: 0 1rem; }
+    .card { background: #fff; box-shadow: 0 1px 3px 0 rgba(0,0,0,.1), 0 1px 2px 0 rgba(0,0,0,.06); border-radius: 0.25rem; padding: 1.5rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.5rem; font-weight: 600; color: #4a5568; margin: 0 0 1rem 0; }
+    .dashboard { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .stat-card { padding: 1rem; border-radius: 0.25rem; text-align: center; }
+    .stat-card h3 { font-size: 1.125rem; font-weight: 600; margin: 0 0 0.5rem 0; }
+    .stat-card .val { font-size: 2.25rem; font-weight: 700; }
+    .stat-blue { background: #bee3f8; color: #2a4365; }
+    .stat-green { background: #c6f6d5; color: #276749; }
+    .stat-yellow { background: #fefcbf; color: #975a16; }
+    .stat-red { background: #fed7d7; color: #9b2c2c; }
+    table { width: 100%; border-collapse: collapse; }
+    thead th { background: #edf2f7; color: #718096; text-transform: uppercase; font-size: 0.75rem; font-weight: 600; padding: 0.75rem 1.5rem; text-align: left; }
+    tbody td { padding: 0.75rem 1.5rem; border-bottom: 1px solid #edf2f7; font-size: 0.875rem; }
+    tbody tr:hover { background: #f7fafc; }
+    .clone-section { margin-bottom: 2rem; }
+    .clone-section h2 { border-bottom: 2px solid #edf2f7; padding-bottom: 0.5rem; }
+    .clone-item { padding: 1rem 0; border-bottom: 1px solid #edf2f7; }
+    .clone-item:last-child { border-bottom: none; }
+    .clone-info { color: #718096; font-size: 0.875rem; margin-bottom: 0.25rem; }
+    .toggle-btn { background: #a0aec0; color: #fff; border: none; padding: 0.125rem 0.5rem; font-size: 0.75rem; border-radius: 0.25rem; cursor: pointer; margin-left: 0.5rem; }
+    .toggle-btn:focus { outline: none; }
+    .code-block { background: #f7fafc; border: 1px solid #edf2f7; border-radius: 0.25rem; padding: 1rem; margin-top: 0.5rem; font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 0.875rem; color: #2d3748; white-space: pre-wrap; overflow-x: auto; display: none; }
+    .code-block.visible { display: block; }
+    .no-dupes { color: #27ae60; font-weight: 700; font-size: 1.125rem; }
+    .footer { margin-top: 3rem; padding: 2rem 0; border-top: 1px solid #e0e0e0; text-align: center; font-family: -apple-system, sans-serif; color: #666; }
+    .footer p { margin: 0.5rem 0; font-size: 0.875rem; }
+    .footer a { color: #0066cc; }
+    .footer .small { font-size: 0.75rem; color: #999; }
+    @media (max-width: 768px) { .dashboard { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1>jscpd - copy/paste report</h1>
+    </div>
+  </header>
+
+  <div class="main">
+    <div class="card">
+      <section>
+        <h2>Dashboard</h2>
+        <div class="dashboard">
+          <div class="stat-card stat-blue">
+            <h3>Total Files</h3>
+            <div class="val">10</div>
+          </div>
+          <div class="stat-card stat-green">
+            <h3>Total Lines of Code</h3>
+            <div class="val">4630</div>
+          </div>
+          <div class="stat-card stat-yellow">
+            <h3>Number of Clones</h3>
+            <div class="val">6</div>
+          </div>
+          <div class="stat-card stat-red">
+            <h3>Duplicated Lines</h3>
+            <div class="val">50 (1.08%)</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="card">
+      <section>
+        <h2>Formats with Duplications</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Format</th>
+              <th>Files</th>
+              <th>Lines</th>
+              <th>Clones</th>
+              <th>Duplicated Lines</th>
+              <th>Duplicated Tokens</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td><a href="#cpp-clones">cpp</a></td>
+              <td>1</td>
+              <td>16</td>
+              <td>0</td>
+              <td>0 (0.00%)</td>
+              <td>0 (0.00%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#css-clones">css</a></td>
+              <td>2</td>
+              <td>124</td>
+              <td>0</td>
+              <td>0 (0.00%)</td>
+              <td>0 (0.00%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#docker-clones">docker</a></td>
+              <td>1</td>
+              <td>17</td>
+              <td>0</td>
+              <td>0 (0.00%)</td>
+              <td>0 (0.00%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#javascript-clones">javascript</a></td>
+              <td>2</td>
+              <td>104</td>
+              <td>0</td>
+              <td>0 (0.00%)</td>
+              <td>0 (0.00%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#php-clones">php</a></td>
+              <td>2</td>
+              <td>120</td>
+              <td>1</td>
+              <td>10 (8.33%)</td>
+              <td>79 (8.97%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#sql-clones">sql</a></td>
+              <td>1</td>
+              <td>4116</td>
+              <td>0</td>
+              <td>0 (0.00%)</td>
+              <td>0 (0.00%)</td>
+            </tr>
+            
+            <tr>
+              <td><a href="#txt-clones">txt</a></td>
+              <td>1</td>
+              <td>133</td>
+              <td>5</td>
+              <td>40 (30.08%)</td>
+              <td>532 (38.95%)</td>
+            </tr>
+            
+            <tr style="font-weight: 700;">
+              <td>Total</td>
+              <td>10</td>
+              <td>4630</td>
+              <td>6</td>
+              <td>50 (1.08%)</td>
+              <td>611 (1.11%)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    
+    
+    <div class="card">
+      <section class="clone-section">
+        <a name="php-clones"></a>
+        <h2>php</h2>
+        <div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              api/API.php (Line 23:143 - Line 32:33),
+              api/API.php (Line 38:239 - Line 47:33)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-php-1')">Show code</button>
+            </div>
+            <pre id="code-php-1" class="code-block">            $records = $conn-&#62;prepare(&#39;SELECT * FROM airports WHERE airport like &#34;%&#39;.$_GET[&#39;search&#39;].&#39;%&#34; or code like &#34;%&#39;.$_GET[&#39;search&#39;].&#39;%&#34;&#39;);
+            $records-&#62;execute();
+            $results = $records-&#62;fetchAll(PDO::FETCH_ASSOC);
+            if(count($results) &#62; 0) {
+                $obj=[&#34;status&#34;=&#62;&#34;200&#34;,&#34;statusDescription&#34;=&#62;&#34;Ok&#34;];
+                array_unshift($results,$obj);
+                $jsonObj= json_encode($results);
+            }
+            else {
+                $obj=[&#34;status&#34;=&#62;&#34;440&#34;,&#34;statusDescription&#34;=&#62;&#34;No matching airports found&#34;];</pre>
+          </div>
+          
+        </div>
+      </section>
+    </div>
+    
+    <div class="card">
+      <section class="clone-section">
+        <a name="txt-clones"></a>
+        <h2>txt</h2>
+        <div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              reports/opengrep.txt (Line 7:42 - Line 14:47),
+              reports/opengrep.txt (Line 43:43 - Line 50:47)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-txt-1')">Show code</button>
+            </div>
+            <pre id="code-txt-1" class="code-block">        code like &#34;%&#39;.$_GET[&#39;search&#39;].&#39;%&#34;&#39;);
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli-&#62;prepare(&#34;INSERT INTO test(id,
+  label) VALUES (?, ?)&#34;);`) or a safe library.</pre>
+          </div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              reports/opengrep.txt (Line 7:42 - Line 14:47),
+              reports/opengrep.txt (Line 63:37 - Line 70:47)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-txt-2')">Show code</button>
+            </div>
+            <pre id="code-txt-2" class="code-block">        code like &#34;%&#39;.$_GET[&#39;search&#39;].&#39;%&#34;&#39;);
+
+  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli-&#62;prepare(&#34;INSERT INTO test(id,
+  label) VALUES (?, ?)&#34;);`) or a safe library.</pre>
+          </div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              reports/opengrep.txt (Line 9:3 - Line 14:47),
+              reports/opengrep.txt (Line 27:3 - Line 32:47)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-txt-3')">Show code</button>
+            </div>
+            <pre id="code-txt-3" class="code-block">  error  php.lang.security.injection.tainted-sql-string.tainted-sql-string
+  User data flows into this manually-constructed SQL string. User data can be safely inserted into SQL
+  strings using prepared statements or an object-relational mapper (ORM). Manually-constructed SQL
+  strings is a possible indicator of SQL injection, which could let an attacker steal or manipulate
+  data from the database. Instead, use prepared statements (`$mysqli-&#62;prepare(&#34;INSERT INTO test(id,
+  label) VALUES (?, ?)&#34;);`) or a safe library.</pre>
+          </div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              reports/opengrep.txt (Line 99:13 - Line 107:57),
+              reports/opengrep.txt (Line 111:14 - Line 119:57)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-txt-4')">Show code</button>
+            </div>
+            <pre id="code-txt-4" class="code-block">web-app/book.html
+
+  warn  html.security.audit.missing-integrity.missing-integrity
+  This tag is missing an &#39;integrity&#39; subresource integrity attribute. The &#39;integrity&#39; attribute allows
+  for the browser to verify that externally hosted files (for example from a CDN) are delivered without
+  unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted
+  resource, this could lead to XSS and other types of attacks. To prevent this, include the
+  base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the
+  &#39;integrity&#39; attribute for all externally hosted files.</pre>
+          </div>
+          
+          <div class="clone-item">
+            <div class="clone-info">
+              reports/opengrep.txt (Line 99:13 - Line 107:57),
+              reports/opengrep.txt (Line 123:16 - Line 131:57)
+            </div>
+            <div>
+              <button class="toggle-btn" onclick="toggle('code-txt-5')">Show code</button>
+            </div>
+            <pre id="code-txt-5" class="code-block">web-app/book.html
+
+  warn  html.security.audit.missing-integrity.missing-integrity
+  This tag is missing an &#39;integrity&#39; subresource integrity attribute. The &#39;integrity&#39; attribute allows
+  for the browser to verify that externally hosted files (for example from a CDN) are delivered without
+  unexpected manipulation. Without this attribute, if an attacker can modify the externally hosted
+  resource, this could lead to XSS and other types of attacks. To prevent this, include the
+  base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the
+  &#39;integrity&#39; attribute for all externally hosted files.</pre>
+          </div>
+          
+        </div>
+      </section>
+    </div>
+    
+    
+  </div>
+
+  <div class="footer">
+    <p>Generated by <a href="https://jscpd.dev" target="_blank">jscpd</a> v5.4.2 by <a href="https://github.com/kucherenko" target="_blank">Andrey Kucherenko</a></p>
+    <p><a href="https://www.npmjs.com/package/jscpd" target="_blank"><img src="https://img.shields.io/npm/dw/jscpd.svg?style=flat-square" alt="npm weekly downloads" style="vertical-align: middle;"></a></p>
+  </div>
+
+  <script>
+    function toggle(id) {
+      var el = document.getElementById(id);
+      if (el) { el.classList.toggle('visible'); }
+    }
+  </script>
+</body>
+</html>

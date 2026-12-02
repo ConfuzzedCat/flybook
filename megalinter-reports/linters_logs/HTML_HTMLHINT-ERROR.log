@@ -1,0 +1,33 @@
+Results of htmlhint linter (version 1.9.2)
+See documentation on https://megalinter.io/10.2.0/descriptors/html_htmlhint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   web-app/book.html
+      L72 |...-lg btn-primary btn-block" type="button" id="findFlights">Find</button>
+                                                      ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+      L97 |                    <tbody id="flightsTblBody">
+                                     ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   web-app/index.html
+      L18 |    <input type="email" id="inputEmail" class="form-control" placeholder="Email address" required="" ...
+                                  ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+      L21 |    <input type="password" id="inputPassword" class="form-control" placeholder="Password" required=""
+                                     ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+
+   Config loaded: /action/lib/.automation/.htmlhintrc
+
+   web-app/service.html
+      L40 |                <pre id="mysqlStart">Loading..</pre>
+                               ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+      L50 |                <pre id="apacheStart">Loading..</pre>
+                               ^ The id and class attribute values must be in lowercase and split by a dash. (id-class-value)
+
+Scanned 3 files, found 6 errors in 3 files (67 ms)
+

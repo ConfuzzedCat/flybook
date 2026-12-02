@@ -1,0 +1,11 @@
+Results of yamllint linter (version 1.38.0)
+See documentation on https://megalinter.io/10.2.0/descriptors/yaml_yamllint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+docker-compose.yml
+  1:1       warning  missing document start "---"  (document-start)
+  22:17     error    trailing spaces  (trailing-spaces)
+
+

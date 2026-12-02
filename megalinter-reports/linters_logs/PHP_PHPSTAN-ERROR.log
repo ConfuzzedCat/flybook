@@ -1,0 +1,19 @@
+Results of phpstan linter (version 2.3.2)
+See documentation on https://megalinter.io/10.2.0/descriptors/php_phpstan/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+ ------ -------------------------------------------------------------------- 
+  Line   API.php                                                             
+ ------ -------------------------------------------------------------------- 
+  110    File ends with a trailing whitespace. This may cause problems when  
+         running the code in the web browser. Remove the closing ?> mark or  
+         remove the whitespace.                                              
+         🪪  whitespace.fileEnd                                              
+ ------ -------------------------------------------------------------------- 
+
+
+ [ERROR] Found 1 error                                                          
+
+

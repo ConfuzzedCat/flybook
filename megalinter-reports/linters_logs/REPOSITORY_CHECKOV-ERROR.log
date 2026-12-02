@@ -1,0 +1,35 @@
+Results of checkov linter (version 3.3.30)
+See documentation on https://megalinter.io/10.2.0/descriptors/repository_checkov/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+dockerfile scan results:
+
+Passed checks: 107, Failed checks: 1, Skipped checks: 0
+
+Check: CKV_DOCKER_3: "Ensure that a user for the container has been created"
+	FAILED for resource: /Dockerfile.
+	File: /Dockerfile:1-17
+	Guide: https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created
+
+		1  | FROM php:7.3-apache
+		2  | 
+		3  | #RUN mkdir /var/www/html/flybook
+		4  | COPY ./web-app/ /var/www/html/ 
+		5  | COPY ./api/ /var/www/html/api/
+		6  | #COPY ./cgi-bin/status_check.cgi /usr/lib/cgi-bin/status_check.cgi
+		7  | COPY ./cgi-bin/ /usr/lib/cgi-bin/
+		8  | RUN chmod +x /usr/lib/cgi-bin/status_check
+		9  | 
+		10 | RUN docker-php-ext-install pdo_mysql
+		11 | RUN a2enmod rewrite
+		12 | RUN a2enmod cgi
+		13 | RUN service apache2 restart
+		14 | RUN chown -R www-data:www-data /var/www
+		15 | #RUN ln -s /etc/apache2/mods-available/cgi.load /etc/apache2/mods-enabled/
+		16 | 
+		17 | EXPOSE 80
+
+
+

@@ -1,0 +1,39 @@
+Results of djlint linter (version 1.47.0)
+See documentation on https://megalinter.io/10.2.0/descriptors/html_djlint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+
+Linting 3/3 files
+
+
+web-app/book.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 31:0 Found extra blank lines. 
+H021 41:20 Inline styles should be avoided. <div class="autocomp
+H021 53:20 Inline styles should be avoided. <div class="autocomp
+H014 104:0 Found extra blank lines. 
+H014 110:0 Found extra blank lines. 
+H014 151:0 Found extra blank lines. 
+H014 295:0 Found extra blank lines. 
+H014 298:0 Found extra blank lines. 
+
+web-app/index.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 11:0 Found extra blank lines. 
+H021 15:4 Inline styles should be avoided. <i class="fas fa-pla
+
+web-app/service.html
+───────────────────────────────────────────────────────────────────────────────
+H030 2:0 Consider adding a meta description. <html lang="en"> <he
+H014 30:0 Found extra blank lines. 
+H014 57:0 Found extra blank lines. 
+H014 94:0 Found extra blank lines. 
+H014 97:0 Found extra blank lines. 
+
+Linted 3 files, found 17 errors.
+
+

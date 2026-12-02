@@ -1,0 +1,13 @@
+Results of markdownlint linter (version 0.49.1)
+See documentation on https://megalinter.io/10.2.0/descriptors/markdown_markdownlint/
+-----------------------------------------------
+
+❌ [ERROR] for workspace /tmp/lint
+Linter raw log:
+README.md:3:76 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+README.md:9:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+README.md:11:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+README.md:16:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000"]
+README.md:18:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000/book.htm..."]
+README.md:20:3 error MD034/no-bare-urls Bare URL used [Context: "http://localhost:8000/service...."]
+
